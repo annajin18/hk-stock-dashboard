@@ -5599,7 +5599,6 @@
       "totalAmountHKD": 688837600,
       "unlockType": "基石解禁",
       "industry": "电脑及周边器材",
-      "source": "智通财经",
       "investors": [
         {
           "name": "泰康人寿保险有限责任公司",
@@ -5722,6 +5721,7 @@
           "lockupMonths": 6
         }
       ],
+      "source": "Excel补充",
       "price": 7.07,
       "prevClose": 7.195,
       "changePct": -1.81,
@@ -10923,5 +10923,5 @@
   ],
   "dropped": [],
   "warnings": [],
-  "today": "2026-11-28"
+  "today": "2026-11-29"
 }
