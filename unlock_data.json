@@ -214,11 +214,11 @@
         }
       ],
       "source": "Excel补充",
-      "price": 17.86,
-      "prevClose": 18.66,
-      "changePct": -4.29,
-      "unlockValue": 2641965504,
-      "unlockValueYi": 26.41965504,
+      "price": 18.53,
+      "prevClose": 17.86,
+      "changePct": 3.75,
+      "unlockValue": 2741076192,
+      "unlockValueYi": 27.41076192,
       "issuePrice": 19.6,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -226,7 +226,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": true,
-      "riskText": "现价低于发行价9%，基石投资者处于浮亏，被动减持可能性较低。解禁市值26.4亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价低于发行价5%，基石投资者处于浮亏，被动减持可能性较低。解禁市值27.4亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "02513.HK",
@@ -330,11 +330,11 @@
         }
       ],
       "source": "Excel补充",
-      "price": 364.2,
-      "prevClose": 358.2,
-      "changePct": 1.68,
-      "unlockValue": 9353238720,
-      "unlockValueYi": 93.5323872,
+      "price": 342.6,
+      "prevClose": 364.2,
+      "changePct": -5.93,
+      "unlockValue": 8798516160,
+      "unlockValueYi": 87.9851616,
       "issuePrice": 116.2,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -342,7 +342,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": true,
-      "riskText": "现价较发行价涨幅213%，基石投资者浮盈丰厚，解禁后减持意愿较强。解禁市值93.5亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价涨幅195%，基石投资者浮盈丰厚，解禁后减持意愿较强。解禁市值88.0亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "02675.HK",
@@ -470,11 +470,11 @@
         }
       ],
       "source": "Excel补充",
-      "price": 24.88,
-      "prevClose": 24.58,
-      "changePct": 1.22,
-      "unlockValue": 335745648,
-      "unlockValueYi": 3.35745648,
+      "price": 25.32,
+      "prevClose": 24.88,
+      "changePct": 1.77,
+      "unlockValue": 341683272,
+      "unlockValueYi": 3.41683272,
       "issuePrice": 43.24,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -482,7 +482,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": false,
-      "riskText": "现价较发行价跌幅42%，持仓处于亏损状态，解禁抛压相对可控。解禁市值3.4亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价跌幅41%，持仓处于亏损状态，解禁抛压相对可控。解禁市值3.4亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "09903.HK",
@@ -650,11 +650,11 @@
         }
       ],
       "source": "Excel补充",
-      "price": 54.85,
-      "prevClose": 58.5,
-      "changePct": -6.24,
-      "unlockValue": 600075455,
-      "unlockValueYi": 6.00075455,
+      "price": 56.4,
+      "prevClose": 54.85,
+      "changePct": 2.83,
+      "unlockValue": 617032920,
+      "unlockValueYi": 6.1703292,
       "issuePrice": 144.6,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -662,7 +662,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": true,
-      "riskText": "现价较发行价跌幅62%，持仓处于亏损状态，解禁抛压相对可控。解禁市值6.0亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价跌幅61%，持仓处于亏损状态，解禁抛压相对可控。解禁市值6.2亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "00100.HK",
@@ -791,8 +791,8 @@
       ],
       "source": "Excel补充",
       "price": 111.3,
-      "prevClose": 114.2,
-      "changePct": -2.54,
+      "prevClose": 111.3,
+      "changePct": 0.0,
       "unlockValue": 1836899652,
       "unlockValueYi": 18.36899652,
       "issuePrice": 165.0,
@@ -914,11 +914,11 @@
         }
       ],
       "source": "Excel补充",
-      "price": 42.14,
-      "prevClose": 41.72,
-      "changePct": 1.01,
-      "unlockValue": 565535656,
-      "unlockValueYi": 5.65535656,
+      "price": 42.2,
+      "prevClose": 42.14,
+      "changePct": 0.14,
+      "unlockValue": 566340880,
+      "unlockValueYi": 5.6634088,
       "issuePrice": 57.97,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -1022,11 +1022,11 @@
         }
       ],
       "source": "Excel补充",
-      "price": 70.3,
-      "prevClose": 70.95,
-      "changePct": -0.92,
-      "unlockValue": 1458036060,
-      "unlockValueYi": 14.5803606,
+      "price": 68.75,
+      "prevClose": 70.3,
+      "changePct": -2.2,
+      "unlockValue": 1425888750,
+      "unlockValueYi": 14.2588875,
       "issuePrice": 104.8,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -1034,7 +1034,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": true,
-      "riskText": "现价较发行价跌幅33%，持仓处于亏损状态，解禁抛压相对可控。解禁市值14.6亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价跌幅34%，持仓处于亏损状态，解禁抛压相对可控。解禁市值14.3亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "01641.HK",
@@ -1058,11 +1058,11 @@
         }
       ],
       "source": "Excel补充",
-      "price": 2.96,
-      "prevClose": 2.995,
-      "changePct": -1.17,
-      "unlockValue": 5271760,
-      "unlockValueYi": 0.0527176,
+      "price": 2.92,
+      "prevClose": 2.96,
+      "changePct": -1.35,
+      "unlockValue": 5200520,
+      "unlockValueYi": 0.0520052,
       "issuePrice": 12.26,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -1230,11 +1230,11 @@
         }
       ],
       "source": "Excel补充",
-      "price": 267.6,
-      "prevClose": 272.8,
-      "changePct": -1.91,
-      "unlockValue": 3851914680,
-      "unlockValueYi": 38.5191468,
+      "price": 269.0,
+      "prevClose": 267.6,
+      "changePct": 0.52,
+      "unlockValue": 3872066700,
+      "unlockValueYi": 38.720667,
       "issuePrice": 162.0,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -1242,7 +1242,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": true,
-      "riskText": "现价较发行价涨幅65%，基石投资者浮盈丰厚，解禁后减持意愿较强。解禁市值38.5亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价涨幅66%，基石投资者浮盈丰厚，解禁后减持意愿较强。解禁市值38.7亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "09611.HK",
@@ -1306,11 +1306,11 @@
         }
       ],
       "source": "Excel补充",
-      "price": 19.78,
-      "prevClose": 19.79,
-      "changePct": -0.05,
-      "unlockValue": 280893802,
-      "unlockValueYi": 2.80893802,
+      "price": 19.44,
+      "prevClose": 19.78,
+      "changePct": -1.72,
+      "unlockValue": 276065496,
+      "unlockValueYi": 2.76065496,
       "issuePrice": 31.0,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -1318,7 +1318,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": false,
-      "riskText": "现价较发行价跌幅36%，持仓处于亏损状态，解禁抛压相对可控。解禁市值2.8亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价跌幅37%，持仓处于亏损状态，解禁抛压相对可控。解禁市值2.8亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "01768.HK",
@@ -1398,11 +1398,11 @@
         }
       ],
       "source": "Excel补充",
-      "price": 296.2,
-      "prevClose": 302.8,
-      "changePct": -2.18,
-      "unlockValue": 1902670320,
-      "unlockValueYi": 19.0267032,
+      "price": 295.6,
+      "prevClose": 296.2,
+      "changePct": -0.2,
+      "unlockValue": 1898816160,
+      "unlockValueYi": 18.9881616,
       "issuePrice": 236.61,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -1554,11 +1554,11 @@
         }
       ],
       "source": "Excel补充",
-      "price": 94.7,
-      "prevClose": 96.75,
-      "changePct": -2.12,
-      "unlockValue": 1905373470,
-      "unlockValueYi": 19.0537347,
+      "price": 94.35,
+      "prevClose": 94.7,
+      "changePct": -0.37,
+      "unlockValue": 1898331435,
+      "unlockValueYi": 18.98331435,
       "issuePrice": 248.01,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -1566,7 +1566,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": true,
-      "riskText": "现价较发行价跌幅62%，持仓处于亏损状态，解禁抛压相对可控。解禁市值19.1亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价跌幅62%，持仓处于亏损状态，解禁抛压相对可控。解禁市值19.0亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "02768.HK",
@@ -1646,11 +1646,11 @@
         }
       ],
       "source": "Excel补充",
-      "price": 39.5,
+      "price": 39.16,
       "prevClose": 39.5,
-      "changePct": 0.0,
-      "unlockValue": 350333400,
-      "unlockValueYi": 3.503334,
+      "changePct": -0.86,
+      "unlockValue": 347317872,
+      "unlockValueYi": 3.4731787199999995,
       "issuePrice": 36.0,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -1658,7 +1658,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": false,
-      "riskText": "现价较发行价变动10%，浮动空间有限。解禁市值3.5亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价变动9%，浮动空间有限。解禁市值3.5亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "02677.HK",
@@ -1706,11 +1706,11 @@
         }
       ],
       "source": "Excel补充",
-      "price": 22.88,
-      "prevClose": 22.86,
-      "changePct": 0.09,
-      "unlockValue": 34329152,
-      "unlockValueYi": 0.34329152,
+      "price": 23.18,
+      "prevClose": 22.88,
+      "changePct": 1.31,
+      "unlockValue": 34779272,
+      "unlockValueYi": 0.34779272,
       "issuePrice": 60.51,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -1854,11 +1854,11 @@
         }
       ],
       "source": "Excel补充",
-      "price": 38.4,
-      "prevClose": 37.88,
-      "changePct": 1.37,
-      "unlockValue": 5259755520,
-      "unlockValueYi": 52.5975552,
+      "price": 38.54,
+      "prevClose": 38.4,
+      "changePct": 0.36,
+      "unlockValue": 5278931712,
+      "unlockValueYi": 52.78931712,
       "issuePrice": 39.0,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -1866,7 +1866,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": true,
-      "riskText": "现价低于发行价2%，基石投资者处于浮亏，被动减持可能性较低。解禁市值52.6亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价低于发行价1%，基石投资者处于浮亏，被动减持可能性较低。解禁市值52.8亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "03200.HK",
@@ -1970,11 +1970,11 @@
         }
       ],
       "source": "Excel补充",
-      "price": 47.52,
-      "prevClose": 48.84,
-      "changePct": -2.7,
-      "unlockValue": 1198378368,
-      "unlockValueYi": 11.98378368,
+      "price": 47.8,
+      "prevClose": 47.52,
+      "changePct": 0.59,
+      "unlockValue": 1205439520,
+      "unlockValueYi": 12.0543952,
       "issuePrice": 95.8,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -1982,7 +1982,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": true,
-      "riskText": "现价较发行价跌幅50%，持仓处于亏损状态，解禁抛压相对可控。解禁市值12.0亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价跌幅50%，持仓处于亏损状态，解禁抛压相对可控。解禁市值12.1亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "06809.HK",
@@ -2142,11 +2142,11 @@
         }
       ],
       "source": "Excel补充",
-      "price": 173.4,
-      "prevClose": 170.6,
-      "changePct": 1.64,
-      "unlockValue": 5692375200,
-      "unlockValueYi": 56.923752,
+      "price": 176.6,
+      "prevClose": 173.4,
+      "changePct": 1.85,
+      "unlockValue": 5797424800,
+      "unlockValueYi": 57.974248,
       "issuePrice": 106.89,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -2154,7 +2154,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": true,
-      "riskText": "现价较发行价涨幅62%，基石投资者浮盈丰厚，解禁后减持意愿较强。解禁市值56.9亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价涨幅65%，基石投资者浮盈丰厚，解禁后减持意愿较强。解禁市值58.0亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "00600.HK",
@@ -2298,11 +2298,11 @@
         }
       ],
       "source": "Excel补充",
-      "price": 14.19,
-      "prevClose": 14.66,
-      "changePct": -3.21,
-      "unlockValue": 725907897,
-      "unlockValueYi": 7.25907897,
+      "price": 13.8,
+      "prevClose": 14.19,
+      "changePct": -2.75,
+      "unlockValue": 705956940,
+      "unlockValueYi": 7.0595694,
       "issuePrice": 28.2,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -2310,7 +2310,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": true,
-      "riskText": "现价较发行价跌幅50%，持仓处于亏损状态，解禁抛压相对可控。解禁市值7.3亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价跌幅51%，持仓处于亏损状态，解禁抛压相对可控。解禁市值7.1亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "00470.HK",
@@ -2406,11 +2406,11 @@
         }
       ],
       "source": "Excel补充",
-      "price": 19.25,
-      "prevClose": 19.15,
-      "changePct": 0.52,
-      "unlockValue": 901027050,
-      "unlockValueYi": 9.0102705,
+      "price": 19.15,
+      "prevClose": 19.25,
+      "changePct": -0.52,
+      "unlockValue": 896346390,
+      "unlockValueYi": 8.963463899999999,
       "issuePrice": 45.8,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -2562,11 +2562,11 @@
         }
       ],
       "source": "Excel补充",
-      "price": 7.68,
-      "prevClose": 7.695,
-      "changePct": -0.13,
-      "unlockValue": 370661383,
-      "unlockValueYi": 3.70661383,
+      "price": 7.79,
+      "prevClose": 7.685,
+      "changePct": 1.37,
+      "unlockValue": 375725722,
+      "unlockValueYi": 3.75725722,
       "issuePrice": 20.12,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -2574,7 +2574,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": false,
-      "riskText": "现价较发行价跌幅62%，持仓处于亏损状态，解禁抛压相对可控。解禁市值3.7亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价跌幅61%，持仓处于亏损状态，解禁抛压相对可控。解禁市值3.8亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "02692.HK",
@@ -2758,11 +2758,11 @@
         }
       ],
       "source": "Excel补充",
-      "price": 29.6,
-      "prevClose": 32.12,
-      "changePct": -7.85,
-      "unlockValue": 270564720,
-      "unlockValueYi": 2.7056472,
+      "price": 30.68,
+      "prevClose": 29.6,
+      "changePct": 3.65,
+      "unlockValue": 280436676,
+      "unlockValueYi": 2.80436676,
       "issuePrice": 71.28,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -2770,7 +2770,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": false,
-      "riskText": "现价较发行价跌幅58%，持仓处于亏损状态，解禁抛压相对可控。解禁市值2.7亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价跌幅57%，持仓处于亏损状态，解禁抛压相对可控。解禁市值2.8亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "02715.HK",
@@ -2842,11 +2842,11 @@
         }
       ],
       "source": "Excel补充",
-      "price": 13.56,
-      "prevClose": 14.21,
-      "changePct": -4.57,
-      "unlockValue": 461699016,
-      "unlockValueYi": 4.61699016,
+      "price": 13.47,
+      "prevClose": 13.56,
+      "changePct": -0.66,
+      "unlockValue": 458634642,
+      "unlockValueYi": 4.58634642,
       "issuePrice": 15.36,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -2934,11 +2934,11 @@
         }
       ],
       "source": "Excel补充",
-      "price": 14.57,
-      "prevClose": 15.04,
-      "changePct": -3.13,
-      "unlockValue": 231479418,
-      "unlockValueYi": 2.31479418,
+      "price": 14.75,
+      "prevClose": 14.57,
+      "changePct": 1.24,
+      "unlockValue": 234339150,
+      "unlockValueYi": 2.3433915,
       "issuePrice": 28.86,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -2946,7 +2946,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": false,
-      "riskText": "现价较发行价跌幅50%，持仓处于亏损状态，解禁抛压相对可控。解禁市值2.3亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价跌幅49%，持仓处于亏损状态，解禁抛压相对可控。解禁市值2.3亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "01989.HK",
@@ -3058,11 +3058,11 @@
         }
       ],
       "source": "Excel补充",
-      "price": 54.15,
-      "prevClose": 55.6,
-      "changePct": -2.61,
-      "unlockValue": 1119524175,
-      "unlockValueYi": 11.19524175,
+      "price": 52.85,
+      "prevClose": 54.15,
+      "changePct": -2.4,
+      "unlockValue": 1092647325,
+      "unlockValueYi": 10.92647325,
       "issuePrice": 71.88,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -3070,7 +3070,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": true,
-      "riskText": "现价较发行价跌幅25%，持仓处于亏损状态，解禁抛压相对可控。解禁市值11.2亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价跌幅26%，持仓处于亏损状态，解禁抛压相对可控。解禁市值10.9亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "02701.HK",
@@ -3126,11 +3126,11 @@
         }
       ],
       "source": "Excel补充",
-      "price": 4.75,
-      "prevClose": 4.955,
-      "changePct": -4.14,
-      "unlockValue": 61571400,
-      "unlockValueYi": 0.615714,
+      "price": 4.86,
+      "prevClose": 4.75,
+      "changePct": 2.32,
+      "unlockValue": 62997264,
+      "unlockValueYi": 0.6299726400000001,
       "issuePrice": 10.8,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -3138,7 +3138,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": false,
-      "riskText": "现价较发行价跌幅56%，持仓处于亏损状态，解禁抛压相对可控。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价跌幅55%，持仓处于亏损状态，解禁抛压相对可控。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "03355.HK",
@@ -3242,11 +3242,11 @@
         }
       ],
       "source": "Excel补充",
-      "price": 33.52,
-      "prevClose": 33.32,
-      "changePct": 0.6,
-      "unlockValue": 567255608,
-      "unlockValueYi": 5.67255608,
+      "price": 33.28,
+      "prevClose": 33.52,
+      "changePct": -0.72,
+      "unlockValue": 563194112,
+      "unlockValueYi": 5.63194112,
       "issuePrice": 41.6,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -3254,7 +3254,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": true,
-      "riskText": "现价低于发行价19%，基石投资者处于浮亏，被动减持可能性较低。解禁市值5.7亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价低于发行价20%，基石投资者处于浮亏，被动减持可能性较低。解禁市值5.6亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "02632.HK",
@@ -3286,11 +3286,11 @@
         }
       ],
       "source": "Excel补充",
-      "price": 60.0,
-      "prevClose": 58.2,
-      "changePct": 3.09,
-      "unlockValue": 149250000,
-      "unlockValueYi": 1.4925,
+      "price": 68.6,
+      "prevClose": 60.0,
+      "changePct": 14.33,
+      "unlockValue": 170642500,
+      "unlockValueYi": 1.706425,
       "issuePrice": 44.2,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -3298,7 +3298,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": false,
-      "riskText": "现价较发行价涨幅36%，存在一定减持动力。解禁市值1.5亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价涨幅55%，基石投资者浮盈丰厚，解禁后减持意愿较强。解禁市值1.7亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "00664.HK",
@@ -3322,11 +3322,11 @@
         }
       ],
       "source": "Excel补充",
-      "price": 13.37,
-      "prevClose": 13.4,
-      "changePct": -0.22,
-      "unlockValue": 6685000,
-      "unlockValueYi": 0.06685,
+      "price": 13.03,
+      "prevClose": 13.37,
+      "changePct": -2.54,
+      "unlockValue": 6515000,
+      "unlockValueYi": 0.06515,
       "issuePrice": 60.0,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -3422,11 +3422,11 @@
         }
       ],
       "source": "Excel补充",
-      "price": 6.91,
-      "prevClose": 7.345,
-      "changePct": -5.99,
-      "unlockValue": 312558968,
-      "unlockValueYi": 3.12558968,
+      "price": 6.64,
+      "prevClose": 6.905,
+      "changePct": -3.84,
+      "unlockValue": 300563584,
+      "unlockValueYi": 3.00563584,
       "issuePrice": 17.0,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -3434,7 +3434,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": false,
-      "riskText": "现价较发行价跌幅59%，持仓处于亏损状态，解禁抛压相对可控。解禁市值3.1亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价跌幅61%，持仓处于亏损状态，解禁抛压相对可控。解禁市值3.0亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "06656.HK",
@@ -3618,11 +3618,11 @@
         }
       ],
       "source": "Excel补充",
-      "price": 66.15,
-      "prevClose": 64.7,
-      "changePct": 2.24,
-      "unlockValue": 447200460,
-      "unlockValueYi": 4.472004600000001,
+      "price": 72.1,
+      "prevClose": 66.15,
+      "changePct": 8.99,
+      "unlockValue": 487424840,
+      "unlockValueYi": 4.874248399999999,
       "issuePrice": 324.21,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -3630,7 +3630,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": false,
-      "riskText": "现价较发行价跌幅80%，持仓处于亏损状态，解禁抛压相对可控。解禁市值4.5亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价跌幅78%，持仓处于亏损状态，解禁抛压相对可控。解禁市值4.9亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "00068.HK",
@@ -3718,11 +3718,11 @@
         }
       ],
       "source": "Excel补充",
-      "price": 3.41,
+      "price": 3.33,
       "prevClose": 3.41,
-      "changePct": 0.0,
-      "unlockValue": 203396270,
-      "unlockValueYi": 2.0339627,
+      "changePct": -2.2,
+      "unlockValue": 198922745,
+      "unlockValueYi": 1.98922745,
       "issuePrice": 7.62,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -3730,7 +3730,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": false,
-      "riskText": "现价较发行价跌幅55%，持仓处于亏损状态，解禁抛压相对可控。解禁市值2.0亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价跌幅56%，持仓处于亏损状态，解禁抛压相对可控。解禁市值2.0亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "03277.HK",
@@ -3986,11 +3986,11 @@
         }
       ],
       "source": "Excel补充",
-      "price": 47.3,
-      "prevClose": 45.56,
-      "changePct": 3.82,
-      "unlockValue": 1544117960,
-      "unlockValueYi": 15.4411796,
+      "price": 46.94,
+      "prevClose": 47.3,
+      "changePct": -0.76,
+      "unlockValue": 1532365688,
+      "unlockValueYi": 15.32365688,
       "issuePrice": 39.88,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -3998,7 +3998,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": true,
-      "riskText": "现价较发行价变动19%，浮动空间有限。解禁市值15.4亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价变动18%，浮动空间有限。解禁市值15.3亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "02476.HK",
@@ -4326,11 +4326,11 @@
         }
       ],
       "source": "Excel补充",
-      "price": 107.3,
-      "prevClose": 109.3,
-      "changePct": -1.83,
-      "unlockValue": 3993716730,
-      "unlockValueYi": 39.9371673,
+      "price": 110.0,
+      "prevClose": 107.3,
+      "changePct": 2.52,
+      "unlockValue": 4094211000,
+      "unlockValueYi": 40.94211,
       "issuePrice": 209.89,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -4338,7 +4338,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": true,
-      "riskText": "现价较发行价跌幅49%，持仓处于亏损状态，解禁抛压相对可控。解禁市值39.9亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价跌幅48%，持仓处于亏损状态，解禁抛压相对可控。解禁市值40.9亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "03296.HK",
@@ -4498,11 +4498,11 @@
         }
       ],
       "source": "Excel补充",
-      "price": 49.12,
-      "prevClose": 50.45,
-      "changePct": -2.64,
-      "unlockValue": 1436764912,
-      "unlockValueYi": 14.36764912,
+      "price": 49.92,
+      "prevClose": 49.12,
+      "changePct": 1.63,
+      "unlockValue": 1460164992,
+      "unlockValueYi": 14.60164992,
       "issuePrice": 77.7,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -4510,7 +4510,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": true,
-      "riskText": "现价较发行价跌幅37%，持仓处于亏损状态，解禁抛压相对可控。解禁市值14.4亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价跌幅36%，持仓处于亏损状态，解禁抛压相对可控。解禁市值14.6亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "01879.HK",
@@ -4686,11 +4686,11 @@
         }
       ],
       "source": "Excel补充",
-      "price": 229.4,
-      "prevClose": 223.0,
-      "changePct": 2.87,
-      "unlockValue": 2058767505,
-      "unlockValueYi": 20.58767505,
+      "price": 219.6,
+      "prevClose": 229.4,
+      "changePct": -4.27,
+      "unlockValue": 1970816670,
+      "unlockValueYi": 19.7081667,
       "issuePrice": 183.2,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -4698,7 +4698,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": true,
-      "riskText": "现价较发行价涨幅25%，存在一定减持动力。解禁市值20.6亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价变动20%，浮动空间有限。解禁市值19.7亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "02493.HK",
@@ -4762,11 +4762,11 @@
         }
       ],
       "source": "Excel补充",
-      "price": 17.0,
-      "prevClose": 17.79,
-      "changePct": -4.44,
-      "unlockValue": 255350200,
-      "unlockValueYi": 2.553502,
+      "price": 16.6,
+      "prevClose": 17.0,
+      "changePct": -2.35,
+      "unlockValue": 249341960,
+      "unlockValueYi": 2.4934196,
       "issuePrice": 27.64,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -4774,7 +4774,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": false,
-      "riskText": "现价较发行价跌幅38%，持仓处于亏损状态，解禁抛压相对可控。解禁市值2.6亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价跌幅40%，持仓处于亏损状态，解禁抛压相对可控。解禁市值2.5亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "01609.HK",
@@ -4822,11 +4822,11 @@
         }
       ],
       "source": "Excel补充",
-      "price": 57.3,
-      "prevClose": 59.0,
+      "price": 55.65,
+      "prevClose": 57.3,
       "changePct": -2.88,
-      "unlockValue": 167482170,
-      "unlockValueYi": 1.6748217,
+      "unlockValue": 162659385,
+      "unlockValueYi": 1.62659385,
       "issuePrice": 98.5,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -4834,7 +4834,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": false,
-      "riskText": "现价较发行价跌幅42%，持仓处于亏损状态，解禁抛压相对可控。解禁市值1.7亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价跌幅44%，持仓处于亏损状态，解禁抛压相对可控。解禁市值1.6亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "01187.HK",
@@ -4946,11 +4946,11 @@
         }
       ],
       "source": "Excel补充",
-      "price": 27.5,
-      "prevClose": 27.4,
-      "changePct": 0.36,
-      "unlockValue": 265493250,
-      "unlockValueYi": 2.6549325,
+      "price": 27.68,
+      "prevClose": 27.5,
+      "changePct": 0.65,
+      "unlockValue": 267231024,
+      "unlockValueYi": 2.67231024,
       "issuePrice": 39.33,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -4982,11 +4982,11 @@
         }
       ],
       "source": "Excel补充",
-      "price": 25.68,
-      "prevClose": 25.92,
-      "changePct": -0.93,
-      "unlockValue": 269850576,
-      "unlockValueYi": 2.69850576,
+      "price": 26.44,
+      "prevClose": 25.68,
+      "changePct": 2.96,
+      "unlockValue": 277836808,
+      "unlockValueYi": 2.77836808,
       "issuePrice": 26.36,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -4994,7 +4994,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": false,
-      "riskText": "现价低于发行价3%，基石投资者处于浮亏，被动减持可能性较低。解禁市值2.7亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价变动0%，浮动空间有限。解禁市值2.8亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "07630.HK",
@@ -5098,11 +5098,11 @@
         }
       ],
       "source": "Excel补充",
-      "price": 7.52,
-      "prevClose": 7.92,
-      "changePct": -5.05,
-      "unlockValue": 104753600,
-      "unlockValueYi": 1.047536,
+      "price": 7.34,
+      "prevClose": 7.52,
+      "changePct": -2.39,
+      "unlockValue": 102246200,
+      "unlockValueYi": 1.022462,
       "issuePrice": 20.09,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -5270,11 +5270,11 @@
         }
       ],
       "source": "Excel补充",
-      "price": 7.53,
-      "prevClose": 7.91,
-      "changePct": -4.8,
-      "unlockValue": 831424950,
-      "unlockValueYi": 8.3142495,
+      "price": 7.59,
+      "prevClose": 7.53,
+      "changePct": 0.8,
+      "unlockValue": 838049850,
+      "unlockValueYi": 8.3804985,
       "issuePrice": 10.5,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -5282,7 +5282,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": true,
-      "riskText": "现价较发行价跌幅28%，持仓处于亏损状态，解禁抛压相对可控。解禁市值8.3亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价跌幅28%，持仓处于亏损状态，解禁抛压相对可控。解禁市值8.4亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "01511.HK",
@@ -5322,11 +5322,11 @@
         }
       ],
       "source": "Excel补充",
-      "price": 51.35,
-      "prevClose": 54.05,
-      "changePct": -5.0,
-      "unlockValue": 222458470,
-      "unlockValueYi": 2.2245847,
+      "price": 51.7,
+      "prevClose": 51.35,
+      "changePct": 0.68,
+      "unlockValue": 223974740,
+      "unlockValueYi": 2.2397474,
       "issuePrice": 60.3,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -5334,7 +5334,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": false,
-      "riskText": "现价低于发行价15%，基石投资者处于浮亏，被动减持可能性较低。解禁市值2.2亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价低于发行价14%，基石投资者处于浮亏，被动减持可能性较低。解禁市值2.2亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "07688.HK",
@@ -5462,11 +5462,11 @@
         }
       ],
       "source": "Excel补充",
-      "price": 11.33,
-      "prevClose": 12.4,
-      "changePct": -8.63,
-      "unlockValue": 370094450,
-      "unlockValueYi": 3.7009445,
+      "price": 12.13,
+      "prevClose": 11.33,
+      "changePct": 7.06,
+      "unlockValue": 396226450,
+      "unlockValueYi": 3.9622645,
       "issuePrice": 26.39,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -5474,7 +5474,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": false,
-      "riskText": "现价较发行价跌幅57%，持仓处于亏损状态，解禁抛压相对可控。解禁市值3.7亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价跌幅54%，持仓处于亏损状态，解禁抛压相对可控。解禁市值4.0亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "06872.HK",
@@ -5530,11 +5530,11 @@
         }
       ],
       "source": "Excel补充",
-      "price": 87.0,
-      "prevClose": 83.75,
-      "changePct": 3.88,
-      "unlockValue": 268173150,
-      "unlockValueYi": 2.6817315,
+      "price": 88.95,
+      "prevClose": 87.0,
+      "changePct": 2.24,
+      "unlockValue": 274183928,
+      "unlockValueYi": 2.741839275,
       "issuePrice": 75.7,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -5542,7 +5542,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": false,
-      "riskText": "现价较发行价变动15%，浮动空间有限。解禁市值2.7亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价变动18%，浮动空间有限。解禁市值2.7亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "03310.HK",
@@ -5574,11 +5574,11 @@
         }
       ],
       "source": "Excel补充",
-      "price": 14.5,
-      "prevClose": 15.15,
-      "changePct": -4.29,
-      "unlockValue": 271045600,
-      "unlockValueYi": 2.710456,
+      "price": 18.58,
+      "prevClose": 14.5,
+      "changePct": 28.14,
+      "unlockValue": 347312224,
+      "unlockValueYi": 3.4731222399999995,
       "issuePrice": 20.81,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -5586,7 +5586,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": false,
-      "riskText": "现价较发行价跌幅30%，持仓处于亏损状态，解禁抛压相对可控。解禁市值2.7亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价低于发行价11%，基石投资者处于浮亏，被动减持可能性较低。解禁市值3.5亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "03388.HK",
@@ -5722,11 +5722,11 @@
         }
       ],
       "source": "Excel补充",
-      "price": 7.99,
-      "prevClose": 8.85,
-      "changePct": -9.72,
-      "unlockValue": 292745610,
-      "unlockValueYi": 2.9274561,
+      "price": 7.53,
+      "prevClose": 7.99,
+      "changePct": -5.82,
+      "unlockValue": 275708475,
+      "unlockValueYi": 2.75708475,
       "issuePrice": 18.8,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -5734,7 +5734,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": false,
-      "riskText": "现价较发行价跌幅57%，持仓处于亏损状态，解禁抛压相对可控。解禁市值2.9亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价跌幅60%，持仓处于亏损状态，解禁抛压相对可控。解禁市值2.8亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "01081.HK",
@@ -5870,11 +5870,11 @@
           "lockupMonths": 6
         }
       ],
-      "price": 18.56,
-      "prevClose": 19.19,
-      "changePct": -3.28,
-      "unlockValue": 783554944,
-      "unlockValueYi": 7.83554944,
+      "price": 18.46,
+      "prevClose": 18.56,
+      "changePct": -0.54,
+      "unlockValue": 779333204,
+      "unlockValueYi": 7.79333204,
       "issuePrice": 66.4,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -6034,11 +6034,11 @@
           "lockupMonths": 6
         }
       ],
-      "price": 47.8,
-      "prevClose": 47.24,
-      "changePct": 1.19,
-      "unlockValue": 338921120,
-      "unlockValueYi": 3.3892112,
+      "price": 41.22,
+      "prevClose": 47.8,
+      "changePct": -13.77,
+      "unlockValue": 292266288,
+      "unlockValueYi": 2.92266288,
       "issuePrice": 96.06,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -6046,7 +6046,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": false,
-      "riskText": "现价较发行价跌幅50%，持仓处于亏损状态，解禁抛压相对可控。解禁市值3.4亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价跌幅57%，持仓处于亏损状态，解禁抛压相对可控。解禁市值2.9亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "06675.HK",
@@ -6134,11 +6134,11 @@
           "lockupMonths": 6
         }
       ],
-      "price": 13.54,
-      "prevClose": 15.0,
-      "changePct": -9.73,
-      "unlockValue": 208700130,
-      "unlockValueYi": 2.0870013045999998,
+      "price": 14.78,
+      "prevClose": 13.54,
+      "changePct": 9.16,
+      "unlockValue": 227812993,
+      "unlockValueYi": 2.2781299322,
       "issuePrice": 18.36,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -6146,7 +6146,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": false,
-      "riskText": "现价较发行价跌幅26%，持仓处于亏损状态，解禁抛压相对可控。解禁市值2.1亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价低于发行价19%，基石投资者处于浮亏，被动减持可能性较低。解禁市值2.3亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "06067.HK",
@@ -6266,11 +6266,11 @@
           "lockupMonths": 6
         }
       ],
-      "price": 5.96,
-      "prevClose": 5.4,
-      "changePct": 10.37,
-      "unlockValue": 442327360,
-      "unlockValueYi": 4.4232736,
+      "price": 6.59,
+      "prevClose": 5.96,
+      "changePct": 10.57,
+      "unlockValue": 489083440,
+      "unlockValueYi": 4.8908344,
       "issuePrice": 8.98,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -6278,7 +6278,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": false,
-      "riskText": "现价较发行价跌幅34%，持仓处于亏损状态，解禁抛压相对可控。解禁市值4.4亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价跌幅27%，持仓处于亏损状态，解禁抛压相对可控。解禁市值4.9亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "06132.HK",
@@ -6342,11 +6342,11 @@
           "lockupMonths": 6
         }
       ],
-      "price": 25.06,
-      "prevClose": 25.08,
-      "changePct": -0.08,
-      "unlockValue": 156068668,
-      "unlockValueYi": 1.56068668,
+      "price": 24.6,
+      "prevClose": 25.06,
+      "changePct": -1.84,
+      "unlockValue": 153203880,
+      "unlockValueYi": 1.5320388,
       "issuePrice": 81.8,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -6354,7 +6354,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": false,
-      "riskText": "现价较发行价跌幅69%，持仓处于亏损状态，解禁抛压相对可控。解禁市值1.6亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价跌幅70%，持仓处于亏损状态，解禁抛压相对可控。解禁市值1.5亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "02335.HK",
@@ -6394,11 +6394,11 @@
           "lockupMonths": 6
         }
       ],
-      "price": 21.76,
-      "prevClose": 22.76,
-      "changePct": -4.39,
-      "unlockValue": 537058560,
-      "unlockValueYi": 5.3705856,
+      "price": 20.98,
+      "prevClose": 21.76,
+      "changePct": -3.58,
+      "unlockValue": 517807380,
+      "unlockValueYi": 5.1780738,
       "issuePrice": 18.2,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -6406,7 +6406,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": true,
-      "riskText": "现价较发行价变动20%，浮动空间有限。解禁市值5.4亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价变动15%，浮动空间有限。解禁市值5.2亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "06106.HK",
@@ -6486,11 +6486,11 @@
           "lockupMonths": 6
         }
       ],
-      "price": 58.2,
-      "prevClose": 56.1,
-      "changePct": 3.74,
-      "unlockValue": 264775080,
-      "unlockValueYi": 2.6477508,
+      "price": 55.9,
+      "prevClose": 58.2,
+      "changePct": -3.95,
+      "unlockValue": 254311460,
+      "unlockValueYi": 2.5431146,
       "issuePrice": 101.6,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -6498,7 +6498,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": false,
-      "riskText": "现价较发行价跌幅43%，持仓处于亏损状态，解禁抛压相对可控。解禁市值2.6亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价跌幅45%，持仓处于亏损状态，解禁抛压相对可控。解禁市值2.5亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "01688.HK",
@@ -6683,10 +6683,10 @@
         }
       ],
       "price": 4.68,
-      "prevClose": 4.81,
-      "changePct": -2.6,
-      "unlockValue": 1466405000,
-      "unlockValueYi": 14.664049999999998,
+      "prevClose": 4.685,
+      "changePct": -0.11,
+      "unlockValue": 1464840000,
+      "unlockValueYi": 14.6484,
       "issuePrice": 10.18,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -6694,7 +6694,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": true,
-      "riskText": "现价较发行价跌幅54%，持仓处于亏损状态，解禁抛压相对可控。解禁市值14.7亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价跌幅54%，持仓处于亏损状态，解禁抛压相对可控。解禁市值14.6亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "01956.HK",
@@ -6758,11 +6758,11 @@
           "lockupMonths": 6
         }
       ],
-      "price": 41.42,
-      "prevClose": 41.36,
-      "changePct": 0.15,
-      "unlockValue": 165704852,
-      "unlockValueYi": 1.65704852,
+      "price": 40.94,
+      "prevClose": 41.42,
+      "changePct": -1.16,
+      "unlockValue": 163784564,
+      "unlockValueYi": 1.63784564,
       "issuePrice": 60.43,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -6770,7 +6770,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": false,
-      "riskText": "现价较发行价跌幅31%，持仓处于亏损状态，解禁抛压相对可控。解禁市值1.7亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价跌幅32%，持仓处于亏损状态，解禁抛压相对可控。解禁市值1.6亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "03661.HK",
@@ -6994,11 +6994,11 @@
           "lockupMonths": 6
         }
       ],
-      "price": 72.4,
-      "prevClose": 74.85,
-      "changePct": -3.27,
-      "unlockValue": 1950550120,
-      "unlockValueYi": 19.5055012,
+      "price": 67.9,
+      "prevClose": 72.4,
+      "changePct": -6.22,
+      "unlockValue": 1829314270,
+      "unlockValueYi": 18.2931427,
       "issuePrice": 85.2,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -7006,7 +7006,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": true,
-      "riskText": "现价低于发行价15%，基石投资者处于浮亏，被动减持可能性较低。解禁市值19.5亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价跌幅20%，持仓处于亏损状态，解禁抛压相对可控。解禁市值18.3亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "06228.HK",
@@ -7110,11 +7110,11 @@
           "lockupMonths": 6
         }
       ],
-      "price": 19.6,
-      "prevClose": 19.9,
-      "changePct": -1.51,
-      "unlockValue": 877684060,
-      "unlockValueYi": 8.776840604,
+      "price": 20.02,
+      "prevClose": 19.6,
+      "changePct": 2.14,
+      "unlockValue": 896491576,
+      "unlockValueYi": 8.9649157598,
       "issuePrice": 26.6,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -7122,7 +7122,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": true,
-      "riskText": "现价较发行价跌幅26%，持仓处于亏损状态，解禁抛压相对可控。解禁市值8.8亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价跌幅25%，持仓处于亏损状态，解禁抛压相对可控。解禁市值9.0亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "09630.HK",
@@ -7290,11 +7290,11 @@
           "lockupMonths": 6
         }
       ],
-      "price": 204.0,
-      "prevClose": 213.6,
-      "changePct": -4.49,
-      "unlockValue": 1308925200,
-      "unlockValueYi": 13.089252,
+      "price": 227.2,
+      "prevClose": 204.0,
+      "changePct": 11.37,
+      "unlockValue": 1457783360,
+      "unlockValueYi": 14.5778336,
       "issuePrice": 246.43,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -7302,7 +7302,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": true,
-      "riskText": "现价低于发行价17%，基石投资者处于浮亏，被动减持可能性较低。解禁市值13.1亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价低于发行价8%，基石投资者处于浮亏，被动减持可能性较低。解禁市值14.6亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "01191.HK",
@@ -7366,19 +7366,19 @@
           "lockupMonths": 6
         }
       ],
-      "price": 74.85,
-      "prevClose": 79.05,
-      "changePct": -5.31,
-      "unlockValue": 501210570,
-      "unlockValueYi": 5.012105699999999,
+      "price": 71.65,
+      "prevClose": 74.85,
+      "changePct": -4.28,
+      "unlockValue": 479782730,
+      "unlockValueYi": 4.797827300000001,
       "issuePrice": 114.0,
       "ccassValidated": false,
       "ccassRatio": 0,
       "ccassNote": "未经过CCASS交叉校验，仅供参考",
       "deviation": 0,
       "deviationFlag": "ok",
-      "isLarge": true,
-      "riskText": "现价较发行价跌幅34%，持仓处于亏损状态，解禁抛压相对可控。解禁市值5.0亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "isLarge": false,
+      "riskText": "现价较发行价跌幅37%，持仓处于亏损状态，解禁抛压相对可控。解禁市值4.8亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "09637.HK",
@@ -7546,11 +7546,11 @@
           "lockupMonths": 6
         }
       ],
-      "price": 19.7,
-      "prevClose": 19.16,
-      "changePct": 2.82,
-      "unlockValue": 556621510,
-      "unlockValueYi": 5.566215102999999,
+      "price": 20.6,
+      "prevClose": 19.7,
+      "changePct": 4.57,
+      "unlockValue": 582050919,
+      "unlockValueYi": 5.820509194000001,
       "issuePrice": 22.6,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -7558,7 +7558,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": true,
-      "riskText": "现价低于发行价13%，基石投资者处于浮亏，被动减持可能性较低。解禁市值5.6亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价低于发行价9%，基石投资者处于浮亏，被动减持可能性较低。解禁市值5.8亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "03952.HK",
@@ -7654,11 +7654,11 @@
           "lockupMonths": 6
         }
       ],
-      "price": 19.1,
-      "prevClose": 21.34,
-      "changePct": -10.5,
-      "unlockValue": 96264000,
-      "unlockValueYi": 0.96264,
+      "price": 19.63,
+      "prevClose": 19.1,
+      "changePct": 2.77,
+      "unlockValue": 98935200,
+      "unlockValueYi": 0.989352,
       "issuePrice": 85.5,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -7666,7 +7666,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": false,
-      "riskText": "现价较发行价跌幅78%，持仓处于亏损状态，解禁抛压相对可控。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价跌幅77%，持仓处于亏损状态，解禁抛压相对可控。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "06636.HK",
@@ -7698,11 +7698,11 @@
           "lockupMonths": 9
         }
       ],
-      "price": 67.95,
-      "prevClose": 65.75,
-      "changePct": 3.35,
-      "unlockValue": 80181000,
-      "unlockValueYi": 0.80181,
+      "price": 67.55,
+      "prevClose": 67.95,
+      "changePct": -0.59,
+      "unlockValue": 79709000,
+      "unlockValueYi": 0.79709,
       "issuePrice": 40.0,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -7710,7 +7710,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": false,
-      "riskText": "现价较发行价涨幅70%，基石投资者浮盈丰厚，解禁后减持意愿较强。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价涨幅69%，基石投资者浮盈丰厚，解禁后减持意愿较强。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "06715.HK",
@@ -7790,11 +7790,11 @@
           "lockupMonths": 6
         }
       ],
-      "price": 43.46,
-      "prevClose": 45.42,
-      "changePct": -4.32,
-      "unlockValue": 354029506,
-      "unlockValueYi": 3.54029506,
+      "price": 43.7,
+      "prevClose": 43.46,
+      "changePct": 0.55,
+      "unlockValue": 355984570,
+      "unlockValueYi": 3.5598457,
       "issuePrice": 75.5,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -7802,7 +7802,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": false,
-      "riskText": "现价较发行价跌幅42%，持仓处于亏损状态，解禁抛压相对可控。解禁市值3.5亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价跌幅42%，持仓处于亏损状态，解禁抛压相对可控。解禁市值3.6亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "06915.HK",
@@ -7826,11 +7826,11 @@
           "lockupMonths": 6
         }
       ],
-      "price": 5.16,
-      "prevClose": 5.14,
-      "changePct": 0.39,
-      "unlockValue": 23034240,
-      "unlockValueYi": 0.2303424,
+      "price": 5.55,
+      "prevClose": 5.16,
+      "changePct": 7.56,
+      "unlockValue": 24775200,
+      "unlockValueYi": 0.247752,
       "issuePrice": 11.2,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -7838,7 +7838,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": false,
-      "riskText": "现价较发行价跌幅54%，持仓处于亏损状态，解禁抛压相对可控。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价跌幅50%，持仓处于亏损状态，解禁抛压相对可控。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "00668.HK",
@@ -7950,11 +7950,11 @@
           "lockupMonths": 6
         }
       ],
-      "price": 105.0,
-      "prevClose": 97.3,
-      "changePct": 7.91,
-      "unlockValue": 2443528500,
-      "unlockValueYi": 24.435285,
+      "price": 107.8,
+      "prevClose": 105.0,
+      "changePct": 2.67,
+      "unlockValue": 2508689260,
+      "unlockValueYi": 25.0868926,
       "issuePrice": 99.32,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -7962,7 +7962,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": true,
-      "riskText": "现价较发行价变动6%，浮动空间有限。解禁市值24.4亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价变动9%，浮动空间有限。解禁市值25.1亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "06880.HK",
@@ -8090,11 +8090,11 @@
           "lockupMonths": 6
         }
       ],
-      "price": 179.6,
-      "prevClose": 174.2,
-      "changePct": 3.1,
-      "unlockValue": 1788833960,
-      "unlockValueYi": 17.8883396,
+      "price": 179.0,
+      "prevClose": 179.6,
+      "changePct": -0.33,
+      "unlockValue": 1782857900,
+      "unlockValueYi": 17.828579,
       "issuePrice": 295.6,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -8102,7 +8102,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": true,
-      "riskText": "现价较发行价跌幅39%，持仓处于亏损状态，解禁抛压相对可控。解禁市值17.9亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价跌幅39%，持仓处于亏损状态，解禁抛压相对可控。解禁市值17.8亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "07687.HK",
@@ -8206,11 +8206,11 @@
           "lockupMonths": 6
         }
       ],
-      "price": 58.05,
-      "prevClose": 60.05,
-      "changePct": -3.33,
-      "unlockValue": 755323380,
-      "unlockValueYi": 7.5532338,
+      "price": 60.0,
+      "prevClose": 58.05,
+      "changePct": 3.36,
+      "unlockValue": 780696000,
+      "unlockValueYi": 7.80696,
       "issuePrice": 87.92,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -8218,7 +8218,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": true,
-      "riskText": "现价较发行价跌幅34%，持仓处于亏损状态，解禁抛压相对可控。解禁市值7.6亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价跌幅32%，持仓处于亏损状态，解禁抛压相对可控。解禁市值7.8亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "00537.HK",
@@ -8290,11 +8290,11 @@
           "lockupMonths": 6
         }
       ],
-      "price": 16.05,
-      "prevClose": 15.93,
-      "changePct": 0.75,
-      "unlockValue": 167643855,
-      "unlockValueYi": 1.67643855,
+      "price": 15.88,
+      "prevClose": 16.05,
+      "changePct": -1.06,
+      "unlockValue": 165868188,
+      "unlockValueYi": 1.65868188,
       "issuePrice": 45.98,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -8454,11 +8454,11 @@
           "lockupMonths": 6
         }
       ],
-      "price": 114.0,
-      "prevClose": 114.9,
-      "changePct": -0.78,
-      "unlockValue": 596961000,
-      "unlockValueYi": 5.96961,
+      "price": 117.6,
+      "prevClose": 114.0,
+      "changePct": 3.16,
+      "unlockValue": 615812400,
+      "unlockValueYi": 6.158124,
       "issuePrice": 380.0,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -8466,7 +8466,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": true,
-      "riskText": "现价较发行价跌幅70%，持仓处于亏损状态，解禁抛压相对可控。解禁市值6.0亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价跌幅69%，持仓处于亏损状态，解禁抛压相对可控。解禁市值6.2亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "02475.HK",
@@ -8706,11 +8706,11 @@
           "lockupMonths": 6
         }
       ],
-      "price": 51.8,
-      "prevClose": 51.55,
-      "changePct": 0.48,
-      "unlockValue": 9634800000,
-      "unlockValueYi": 96.348,
+      "price": 49.44,
+      "prevClose": 51.8,
+      "changePct": -4.56,
+      "unlockValue": 9195840000,
+      "unlockValueYi": 91.9584,
       "issuePrice": 63.28,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -8718,7 +8718,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": true,
-      "riskText": "现价低于发行价18%，基石投资者处于浮亏，被动减持可能性较低。解禁市值96.3亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价跌幅22%，持仓处于亏损状态，解禁抛压相对可控。解禁市值92.0亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "03752.HK",
@@ -8774,11 +8774,11 @@
           "lockupMonths": 6
         }
       ],
-      "price": 38.6,
-      "prevClose": 38.46,
-      "changePct": 0.36,
-      "unlockValue": 279197621,
-      "unlockValueYi": 2.7919762140000004,
+      "price": 39.4,
+      "prevClose": 38.6,
+      "changePct": 2.07,
+      "unlockValue": 284984101,
+      "unlockValueYi": 2.8498410059999997,
       "issuePrice": 38.0,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -8786,7 +8786,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": false,
-      "riskText": "现价较发行价变动2%，浮动空间有限。解禁市值2.8亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价变动4%，浮动空间有限。解禁市值2.8亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "06951.HK",
@@ -8938,11 +8938,11 @@
           "lockupMonths": 6
         }
       ],
-      "price": 67.25,
-      "prevClose": 64.85,
-      "changePct": 3.7,
-      "unlockValue": 2390737500,
-      "unlockValueYi": 23.907375,
+      "price": 68.7,
+      "prevClose": 67.25,
+      "changePct": 2.16,
+      "unlockValue": 2442285000,
+      "unlockValueYi": 24.42285,
       "issuePrice": 100.3,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -8950,7 +8950,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": true,
-      "riskText": "现价较发行价跌幅33%，持仓处于亏损状态，解禁抛压相对可控。解禁市值23.9亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价跌幅32%，持仓处于亏损状态，解禁抛压相对可控。解禁市值24.4亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "02249.HK",
@@ -9126,11 +9126,11 @@
           "lockupMonths": 6
         }
       ],
-      "price": 25.52,
-      "prevClose": 26.24,
-      "changePct": -2.74,
-      "unlockValue": 2756160000,
-      "unlockValueYi": 27.5616,
+      "price": 24.9,
+      "prevClose": 25.52,
+      "changePct": -2.43,
+      "unlockValue": 2689200000,
+      "unlockValueYi": 26.892,
       "issuePrice": 32.3,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -9138,7 +9138,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": true,
-      "riskText": "现价较发行价跌幅21%，持仓处于亏损状态，解禁抛压相对可控。解禁市值27.6亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价跌幅23%，持仓处于亏损状态，解禁抛压相对可控。解禁市值26.9亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "06745.HK",
@@ -9211,8 +9211,8 @@
         }
       ],
       "price": 1.97,
-      "prevClose": 1.99,
-      "changePct": -1.01,
+      "prevClose": 1.97,
+      "changePct": 0.0,
       "unlockValue": 220640000,
       "unlockValueYi": 2.2064,
       "issuePrice": 3.48,
@@ -9518,11 +9518,11 @@
           "lockupMonths": 6
         }
       ],
-      "price": 589.0,
-      "prevClose": 616.5,
-      "changePct": -4.46,
-      "unlockValue": 16049896600,
-      "unlockValueYi": 160.498966,
+      "price": 588.5,
+      "prevClose": 589.0,
+      "changePct": -0.08,
+      "unlockValue": 16036271900,
+      "unlockValueYi": 160.362719,
       "issuePrice": 980.0,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -9530,7 +9530,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": true,
-      "riskText": "现价较发行价跌幅40%，持仓处于亏损状态，解禁抛压相对可控。解禁市值160.5亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价跌幅40%，持仓处于亏损状态，解禁抛压相对可控。解禁市值160.4亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "02720.HK",
@@ -9562,11 +9562,11 @@
           "lockupMonths": 12
         }
       ],
-      "price": 18.0,
-      "prevClose": 18.4,
-      "changePct": -2.17,
-      "unlockValue": 191016000,
-      "unlockValueYi": 1.91016,
+      "price": 17.08,
+      "prevClose": 18.0,
+      "changePct": -5.11,
+      "unlockValue": 181252960,
+      "unlockValueYi": 1.8125295999999997,
       "issuePrice": 12.25,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -9574,7 +9574,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": false,
-      "riskText": "现价较发行价涨幅47%，存在一定减持动力。解禁市值1.9亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价涨幅39%，存在一定减持动力。解禁市值1.8亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "03223.HK",
@@ -9598,11 +9598,11 @@
           "lockupMonths": 6
         }
       ],
-      "price": 81.5,
-      "prevClose": 83.0,
-      "changePct": -1.81,
-      "unlockValue": 1225271000,
-      "unlockValueYi": 12.25271,
+      "price": 83.6,
+      "prevClose": 81.5,
+      "changePct": 2.58,
+      "unlockValue": 1256842400,
+      "unlockValueYi": 12.568424,
       "issuePrice": 0.0,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -9610,7 +9610,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": true,
-      "riskText": "解禁市值12.3亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "解禁市值12.6亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "00625.HK",
@@ -9634,11 +9634,11 @@
           "lockupMonths": 6
         }
       ],
-      "price": 34.46,
-      "prevClose": 34.52,
-      "changePct": -0.17,
-      "unlockValue": 2132729400,
-      "unlockValueYi": 21.327294,
+      "price": 35.16,
+      "prevClose": 34.46,
+      "changePct": 2.03,
+      "unlockValue": 2176052400,
+      "unlockValueYi": 21.760524,
       "issuePrice": 0.0,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -9646,7 +9646,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": true,
-      "riskText": "解禁市值21.3亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "解禁市值21.8亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "09615.HK",
@@ -9670,11 +9670,11 @@
           "lockupMonths": 6
         }
       ],
-      "price": 85.0,
-      "prevClose": 86.05,
-      "changePct": -1.22,
-      "unlockValue": 1219860500,
-      "unlockValueYi": 12.198605,
+      "price": 84.7,
+      "prevClose": 85.0,
+      "changePct": -0.35,
+      "unlockValue": 1215555110,
+      "unlockValueYi": 12.1555511,
       "issuePrice": 0.0,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -9706,11 +9706,11 @@
           "lockupMonths": 6
         }
       ],
-      "price": 124.0,
-      "prevClose": 129.2,
-      "changePct": -4.02,
-      "unlockValue": 622728000,
-      "unlockValueYi": 6.22728,
+      "price": 123.3,
+      "prevClose": 124.0,
+      "changePct": -0.56,
+      "unlockValue": 619212600,
+      "unlockValueYi": 6.192126,
       "issuePrice": 0.0,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -9751,8 +9751,8 @@
         }
       ],
       "price": 143.2,
-      "prevClose": 144.3,
-      "changePct": -0.76,
+      "prevClose": 143.2,
+      "changePct": 0.0,
       "unlockValue": 485032720,
       "unlockValueYi": 4.8503272,
       "issuePrice": 44.09,
@@ -9786,11 +9786,11 @@
           "lockupMonths": 6
         }
       ],
-      "price": 20.16,
-      "prevClose": 21.0,
-      "changePct": -4.0,
-      "unlockValue": 30371040,
-      "unlockValueYi": 0.3037104,
+      "price": 21.92,
+      "prevClose": 20.16,
+      "changePct": 8.73,
+      "unlockValue": 33022480,
+      "unlockValueYi": 0.33022480000000004,
       "issuePrice": 0.0,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -9858,11 +9858,11 @@
           "lockupMonths": 6
         }
       ],
-      "price": 17.55,
-      "prevClose": 17.8,
-      "changePct": -1.4,
-      "unlockValue": 1419386085,
-      "unlockValueYi": 14.19386085,
+      "price": 18.5,
+      "prevClose": 17.55,
+      "changePct": 5.41,
+      "unlockValue": 1496218950,
+      "unlockValueYi": 14.9621895,
       "issuePrice": 0.0,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -9870,7 +9870,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": true,
-      "riskText": "解禁市值14.2亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "解禁市值15.0亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "03228.HK",
@@ -9894,11 +9894,11 @@
           "lockupMonths": 6
         }
       ],
-      "price": 59.9,
-      "prevClose": 60.5,
-      "changePct": -0.99,
-      "unlockValue": 2083825160,
-      "unlockValueYi": 20.8382516,
+      "price": 59.0,
+      "prevClose": 59.9,
+      "changePct": -1.5,
+      "unlockValue": 2052515600,
+      "unlockValueYi": 20.525156,
       "issuePrice": 0.0,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -9906,7 +9906,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": true,
-      "riskText": "解禁市值20.8亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "解禁市值20.5亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "03757.HK",
@@ -9930,11 +9930,11 @@
           "lockupMonths": 6
         }
       ],
-      "price": 186.3,
-      "prevClose": 185.5,
-      "changePct": 0.43,
-      "unlockValue": 862475850,
-      "unlockValueYi": 8.6247585,
+      "price": 192.2,
+      "prevClose": 186.3,
+      "changePct": 3.17,
+      "unlockValue": 889789900,
+      "unlockValueYi": 8.897899,
       "issuePrice": 0.0,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -9942,7 +9942,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": true,
-      "riskText": "解禁市值8.6亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "解禁市值8.9亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "06731.HK",
@@ -9966,11 +9966,11 @@
           "lockupMonths": 6
         }
       ],
-      "price": 35.6,
-      "prevClose": 36.4,
-      "changePct": -2.2,
-      "unlockValue": 1057366280,
-      "unlockValueYi": 10.5736628,
+      "price": 35.22,
+      "prevClose": 35.6,
+      "changePct": -1.07,
+      "unlockValue": 1046079786,
+      "unlockValueYi": 10.46079786,
       "issuePrice": 0.0,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -9978,7 +9978,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": true,
-      "riskText": "解禁市值10.6亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "解禁市值10.5亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "09607.HK",
@@ -10002,11 +10002,11 @@
           "lockupMonths": 6
         }
       ],
-      "price": 36.86,
-      "prevClose": 37.04,
-      "changePct": -0.49,
-      "unlockValue": 832210336,
-      "unlockValueYi": 8.32210336,
+      "price": 36.12,
+      "prevClose": 36.86,
+      "changePct": -2.01,
+      "unlockValue": 815502912,
+      "unlockValueYi": 8.15502912,
       "issuePrice": 0.0,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -10014,7 +10014,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": true,
-      "riskText": "解禁市值8.3亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "解禁市值8.2亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "06802.HK",
@@ -10038,11 +10038,11 @@
           "lockupMonths": 6
         }
       ],
-      "price": 91.0,
-      "prevClose": 93.15,
-      "changePct": -2.31,
-      "unlockValue": 170097109,
-      "unlockValueYi": 1.70097109,
+      "price": 93.5,
+      "prevClose": 91.0,
+      "changePct": 2.75,
+      "unlockValue": 174770106,
+      "unlockValueYi": 1.747701065,
       "issuePrice": 0.0,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -10075,10 +10075,10 @@
         }
       ],
       "price": 1.18,
-      "prevClose": 1.215,
-      "changePct": -3.29,
-      "unlockValue": 880075000,
-      "unlockValueYi": 8.80075,
+      "prevClose": 1.175,
+      "changePct": 0.43,
+      "unlockValue": 883820000,
+      "unlockValueYi": 8.8382,
       "issuePrice": 0.0,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -10110,11 +10110,11 @@
           "lockupMonths": 6
         }
       ],
-      "price": 44.0,
-      "prevClose": 45.18,
-      "changePct": -2.61,
-      "unlockValue": 1829084400,
-      "unlockValueYi": 18.290844,
+      "price": 44.42,
+      "prevClose": 44.0,
+      "changePct": 0.95,
+      "unlockValue": 1846543842,
+      "unlockValueYi": 18.46543842,
       "issuePrice": 0.0,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -10122,7 +10122,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": true,
-      "riskText": "解禁市值18.3亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "解禁市值18.5亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "02384.HK",
@@ -10146,11 +10146,11 @@
           "lockupMonths": 6
         }
       ],
-      "price": 89.05,
-      "prevClose": 99.05,
-      "changePct": -10.1,
-      "unlockValue": 5066152455,
-      "unlockValueYi": 50.66152455,
+      "price": 87.45,
+      "prevClose": 89.05,
+      "changePct": -1.8,
+      "unlockValue": 4975126695,
+      "unlockValueYi": 49.75126695,
       "issuePrice": 0.0,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -10158,7 +10158,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": true,
-      "riskText": "解禁市值50.7亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "解禁市值49.8亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "03275.HK",
@@ -10254,11 +10254,11 @@
           "lockupMonths": 6
         }
       ],
-      "price": 25.7,
-      "prevClose": 24.42,
-      "changePct": 5.24,
-      "unlockValue": 82484150,
-      "unlockValueYi": 0.8248415,
+      "price": 26.3,
+      "prevClose": 25.7,
+      "changePct": 2.33,
+      "unlockValue": 84409850,
+      "unlockValueYi": 0.8440985,
       "issuePrice": 0.0,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -10290,11 +10290,11 @@
           "lockupMonths": 6
         }
       ],
-      "price": 188.2,
-      "prevClose": 189.3,
-      "changePct": -0.58,
-      "unlockValue": 526583600,
-      "unlockValueYi": 5.265835999999999,
+      "price": 182.6,
+      "prevClose": 188.2,
+      "changePct": -2.98,
+      "unlockValue": 510914800,
+      "unlockValueYi": 5.109148,
       "issuePrice": 0.0,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -10302,7 +10302,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": true,
-      "riskText": "解禁市值5.3亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "解禁市值5.1亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "02065.HK",
@@ -10326,11 +10326,11 @@
           "lockupMonths": 6
         }
       ],
-      "price": 21.86,
-      "prevClose": 20.4,
-      "changePct": 7.16,
-      "unlockValue": 216414000,
-      "unlockValueYi": 2.16414,
+      "price": 24.0,
+      "prevClose": 21.86,
+      "changePct": 9.79,
+      "unlockValue": 237600000,
+      "unlockValueYi": 2.376,
       "issuePrice": 0.0,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -10338,7 +10338,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": false,
-      "riskText": "解禁市值2.2亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "解禁市值2.4亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "02681.HK",
@@ -10362,11 +10362,11 @@
           "lockupMonths": 6
         }
       ],
-      "price": 68.0,
-      "prevClose": 69.8,
-      "changePct": -2.58,
-      "unlockValue": 421103600,
-      "unlockValueYi": 4.211036,
+      "price": 69.0,
+      "prevClose": 68.0,
+      "changePct": 1.47,
+      "unlockValue": 427296300,
+      "unlockValueYi": 4.272963,
       "issuePrice": 0.0,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -10374,7 +10374,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": false,
-      "riskText": "解禁市值4.2亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "解禁市值4.3亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "06935.HK",
@@ -10398,11 +10398,11 @@
           "lockupMonths": 6
         }
       ],
-      "price": 27.0,
-      "prevClose": 27.86,
-      "changePct": -3.09,
-      "unlockValue": 65059200,
-      "unlockValueYi": 0.650592,
+      "price": 26.6,
+      "prevClose": 27.0,
+      "changePct": -1.48,
+      "unlockValue": 64095360,
+      "unlockValueYi": 0.6409536,
       "issuePrice": 0.0,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -10470,11 +10470,11 @@
           "lockupMonths": 9
         }
       ],
-      "price": 33.32,
-      "prevClose": 35.16,
-      "changePct": -5.23,
-      "unlockValue": 54458208,
-      "unlockValueYi": 0.54458208,
+      "price": 33.46,
+      "prevClose": 33.32,
+      "changePct": 0.42,
+      "unlockValue": 54687024,
+      "unlockValueYi": 0.54687024,
       "issuePrice": 0.0,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -10514,11 +10514,11 @@
           "lockupMonths": 12
         }
       ],
-      "price": 17.61,
-      "prevClose": 18.88,
-      "changePct": -6.73,
-      "unlockValue": 22576020,
-      "unlockValueYi": 0.2257602,
+      "price": 16.46,
+      "prevClose": 17.61,
+      "changePct": -6.53,
+      "unlockValue": 21101720,
+      "unlockValueYi": 0.2110172,
       "issuePrice": 15.6,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -10526,7 +10526,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": false,
-      "riskText": "现价较发行价变动13%，浮动空间有限。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价变动6%，浮动空间有限。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "07672.HK",
@@ -10550,11 +10550,11 @@
           "lockupMonths": 9
         }
       ],
-      "price": 12.85,
-      "prevClose": 13.03,
-      "changePct": -1.38,
-      "unlockValue": 452911100,
-      "unlockValueYi": 4.529111,
+      "price": 12.67,
+      "prevClose": 12.85,
+      "changePct": -1.4,
+      "unlockValue": 446566820,
+      "unlockValueYi": 4.4656682,
       "issuePrice": 0.0,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -10586,11 +10586,11 @@
           "lockupMonths": 18
         }
       ],
-      "price": 80.45,
-      "prevClose": 81.3,
-      "changePct": -1.05,
-      "unlockValue": 1618412650,
-      "unlockValueYi": 16.1841265,
+      "price": 80.6,
+      "prevClose": 80.45,
+      "changePct": 0.19,
+      "unlockValue": 1621430200,
+      "unlockValueYi": 16.214302,
       "issuePrice": 77.03,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -10598,7 +10598,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": true,
-      "riskText": "现价较发行价变动4%，浮动空间有限。解禁市值16.2亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价变动5%，浮动空间有限。解禁市值16.2亿港元，属于大额解禁，关注集中抛售风险。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "02520.HK",
@@ -10622,11 +10622,11 @@
           "lockupMonths": 36
         }
       ],
-      "price": 2.1,
-      "prevClose": 2.165,
-      "changePct": -3.23,
-      "unlockValue": 150877710,
-      "unlockValueYi": 1.5087771,
+      "price": 2.06,
+      "prevClose": 2.095,
+      "changePct": -1.43,
+      "unlockValue": 148717170,
+      "unlockValueYi": 1.4871717,
       "issuePrice": 0.0,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -10674,11 +10674,11 @@
           "lockupMonths": 7
         }
       ],
-      "price": 1.3,
-      "prevClose": 1.245,
-      "changePct": 4.42,
-      "unlockValue": 69977050,
-      "unlockValueYi": 0.6997705,
+      "price": 1.44,
+      "prevClose": 1.3,
+      "changePct": 10.77,
+      "unlockValue": 77513040,
+      "unlockValueYi": 0.7751304,
       "issuePrice": 5.5,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -10686,7 +10686,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": false,
-      "riskText": "现价较发行价跌幅76%，持仓处于亏损状态，解禁抛压相对可控。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价跌幅74%，持仓处于亏损状态，解禁抛压相对可控。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "02706.HK",
@@ -10734,11 +10734,11 @@
           "lockupMonths": 6
         }
       ],
-      "price": 34.38,
-      "prevClose": 34.22,
-      "changePct": 0.47,
-      "unlockValue": 49032756,
-      "unlockValueYi": 0.49032756,
+      "price": 34.32,
+      "prevClose": 34.38,
+      "changePct": -0.17,
+      "unlockValue": 48947184,
+      "unlockValueYi": 0.48947184,
       "issuePrice": 27.34,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -10778,11 +10778,11 @@
           "lockupMonths": 11
         }
       ],
-      "price": 130.1,
-      "prevClose": 118.3,
-      "changePct": 9.97,
-      "unlockValue": 204920510,
-      "unlockValueYi": 2.0492051,
+      "price": 157.7,
+      "prevClose": 130.1,
+      "changePct": 21.21,
+      "unlockValue": 248393270,
+      "unlockValueYi": 2.4839326999999995,
       "issuePrice": 24.86,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -10790,7 +10790,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": false,
-      "riskText": "现价较发行价涨幅423%，基石投资者浮盈丰厚，解禁后减持意愿较强。解禁市值2.0亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价涨幅534%，基石投资者浮盈丰厚，解禁后减持意愿较强。解禁市值2.5亿港元，对短期盘面有一定影响。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "03636.HK",
@@ -10870,11 +10870,11 @@
           "lockupMonths": 6
         }
       ],
-      "price": 4.76,
-      "prevClose": 4.8,
-      "changePct": -0.73,
-      "unlockValue": 24717008,
-      "unlockValueYi": 0.24717008,
+      "price": 4.52,
+      "prevClose": 4.765,
+      "changePct": -5.14,
+      "unlockValue": 23446144,
+      "unlockValueYi": 0.23446143999999997,
       "issuePrice": 30.0,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -10882,7 +10882,7 @@
       "deviation": 0,
       "deviationFlag": "ok",
       "isLarge": false,
-      "riskText": "现价较发行价跌幅84%，持仓处于亏损状态，解禁抛压相对可控。本页面数据仅供资讯参考，不构成任何投资建议。"
+      "riskText": "现价较发行价跌幅85%，持仓处于亏损状态，解禁抛压相对可控。本页面数据仅供资讯参考，不构成任何投资建议。"
     },
     {
       "code": "02619.HK",
@@ -10907,8 +10907,8 @@
         }
       ],
       "price": 1.05,
-      "prevClose": 1.06,
-      "changePct": -0.94,
+      "prevClose": 1.05,
+      "changePct": 0.0,
       "unlockValue": 31516800,
       "unlockValueYi": 0.315168,
       "issuePrice": 0.0,
@@ -10923,5 +10923,5 @@
   ],
   "dropped": [],
   "warnings": [],
-  "today": "2026-12-01"
+  "today": "2026-12-02"
 }
