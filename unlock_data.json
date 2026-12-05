@@ -5747,7 +5747,6 @@
       "totalAmountHKD": 2803276494,
       "unlockType": "基石解禁",
       "industry": "环保工程",
-      "source": "智通财经",
       "investors": [
         {
           "name": "GIC Private Limited",
@@ -5870,6 +5869,7 @@
           "lockupMonths": 6
         }
       ],
+      "source": "Excel补充",
       "price": 16.69,
       "prevClose": 18.05,
       "changePct": -7.53,
@@ -5895,7 +5895,6 @@
       "totalAmountHKD": 681140400,
       "unlockType": "基石解禁",
       "industry": "生物技术",
-      "source": "智通财经",
       "investors": [
         {
           "name": "华泰资本投资有限公司及上海高毅资产管理合伙企业(有限合伙)",
@@ -6034,6 +6033,7 @@
           "lockupMonths": 6
         }
       ],
+      "source": "Excel补充",
       "price": 41.5,
       "prevClose": 43.8,
       "changePct": -5.25,
@@ -10923,5 +10923,5 @@
   ],
   "dropped": [],
   "warnings": [],
-  "today": "2026-12-04"
+  "today": "2026-12-05"
 }
