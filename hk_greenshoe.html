@@ -132,7 +132,7 @@
 
     <main class="container mx-auto px-6 md:px-12 pt-[88px] pb-28 lg:pb-16">
         <div class="flex justify-end pt-2">
-            <span class="text-xs text-appleTextGray">2026-12-11 周五｜数据生成 2026-12-11 12:26:15</span>
+            <span class="text-xs text-appleTextGray">2026-12-12 周六｜数据生成 2026-12-12 12:35:31</span>
         </div>
         <div class="my-10">
             <div class="flex flex-col md:flex-row md:justify-between md:items-center">
@@ -156,7 +156,7 @@
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
             <div class="bg-appleCard dark:bg-gray-800 rounded-appleBig p-6 shadow-appleCard">
                 <p class="text-appleTextGray text-sm">绿鞋标的数</p>
-                <p id="statTotal" class="text-[28px] font-bold mt-2">75</p>
+                <p id="statTotal" class="text-[28px] font-bold mt-2">74</p>
             </div>
             <div class="bg-appleCard dark:bg-gray-800 rounded-appleBig p-6 shadow-appleCard">
                 <p class="text-appleTextGray text-sm">当前处于绿鞋保护期</p>
@@ -164,11 +164,11 @@
             </div>
             <div class="bg-appleCard dark:bg-gray-800 rounded-appleBig p-6 shadow-appleCard">
                 <p class="text-appleTextGray text-sm">绿鞋有回购操作标的</p>
-                <p id="statUsed" class="text-[28px] font-bold mt-2 text-appleBlue">45</p>
+                <p id="statUsed" class="text-[28px] font-bold mt-2 text-appleBlue">44</p>
             </div>
             <div class="bg-appleCard dark:bg-gray-800 rounded-appleBig p-6 shadow-appleCard">
                 <p class="text-appleTextGray text-sm">绿鞋已到期完结</p>
-                <p id="statDone" class="text-[28px] font-bold mt-2 text-appleTextGray">73</p>
+                <p id="statDone" class="text-[28px] font-bold mt-2 text-appleTextGray">72</p>
             </div>
         </div>
 
@@ -247,11 +247,11 @@
         // ==================== 数据集（生成时注入） ====================
         const PAGE_DATA = {
       "summary": {
-            "total": 75,
+            "total": 74,
             "protect": 2,
             "zero": 14,
-            "expired": 59,
-            "used": 45,
+            "expired": 58,
+            "used": 44,
             "nodata": 0
       },
       "stocks": [
@@ -281,8 +281,8 @@
                   "status": "protect",
                   "statusText": "绿鞋保护中",
                   "statusClass": "tag-orange",
-                  "protectPct": 25.9,
-                  "daysLeft": 20,
+                  "protectPct": 29.6,
+                  "daysLeft": 19,
                   "dataDate": "2026-12-11",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -525,19 +525,25 @@
                               "isCcass": 0
                         },
                         {
+                              "name": "恒生证券",
+                              "netVolume": 11900.0,
+                              "pct": 12.3,
+                              "isCcass": 0
+                        },
+                        {
                               "name": "盈透证券",
                               "netVolume": 11700.0,
                               "pct": 12.1,
                               "isCcass": 0
                         },
                         {
-                              "name": "交银国际",
+                              "name": "大新证券",
                               "netVolume": 10000.0,
                               "pct": 10.3,
                               "isCcass": 0
                         },
                         {
-                              "name": "大新证券",
+                              "name": "交银国际",
                               "netVolume": 10000.0,
                               "pct": 10.3,
                               "isCcass": 0
@@ -553,43 +559,37 @@
                               "netVolume": 9300.0,
                               "pct": 9.6,
                               "isCcass": 0
-                        },
-                        {
-                              "name": "致富证券",
-                              "netVolume": 7300.0,
-                              "pct": 7.5,
-                              "isCcass": 0
                         }
                   ],
                   "brokerSellTop10": [
                         {
                               "name": "富途证券",
-                              "netVolume": -53900.0,
+                              "netVolume": -53700.0,
                               "pct": 100.0,
                               "isCcass": 0
                         },
                         {
                               "name": "华盛证券",
                               "netVolume": -39800.0,
-                              "pct": 73.8,
+                              "pct": 74.1,
                               "isCcass": 0
                         },
                         {
                               "name": "辉立证券",
                               "netVolume": -37000.0,
-                              "pct": 68.6,
+                              "pct": 68.9,
                               "isCcass": 0
                         },
                         {
                               "name": "凯基证券",
                               "netVolume": -20600.0,
-                              "pct": 38.2,
+                              "pct": 38.4,
                               "isCcass": 0
                         },
                         {
                               "name": "老虎国际",
                               "netVolume": -13300.0,
-                              "pct": 24.7,
+                              "pct": 24.8,
                               "isCcass": 0
                         },
                         {
@@ -613,7 +613,7 @@
                         {
                               "name": "巴克莱",
                               "netVolume": -3800.0,
-                              "pct": 7.0,
+                              "pct": 7.1,
                               "isCcass": 0
                         },
                         {
@@ -633,17 +633,17 @@
                         },
                         {
                               "type": "委托",
-                              "priceAverage": 12.070547,
-                              "orderCount": 42.0,
-                              "volumeTotal": 327500.0,
-                              "amountTotal": 3953104.0
+                              "priceAverage": 12.063362,
+                              "orderCount": 70.0,
+                              "volumeTotal": 1027500.0,
+                              "amountTotal": 12395104.0
                         },
                         {
                               "type": "撤单",
-                              "priceAverage": 12.12,
-                              "orderCount": 1.0,
-                              "volumeTotal": 1300.0,
-                              "amountTotal": 15756.0
+                              "priceAverage": null,
+                              "orderCount": 0.0,
+                              "volumeTotal": 0,
+                              "amountTotal": 0
                         },
                         {
                               "type": "改单",
@@ -680,8 +680,8 @@
                   "status": "protect",
                   "statusText": "绿鞋保护中",
                   "statusClass": "tag-orange",
-                  "protectPct": 68.0,
-                  "daysLeft": 8,
+                  "protectPct": 72.0,
+                  "daysLeft": 7,
                   "dataDate": "2026-12-11",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -901,26 +901,26 @@
                   "brokerBuyTop10": [
                         {
                               "name": "富途证券",
-                              "netVolume": 20800.0,
+                              "netVolume": 21350.0,
                               "pct": 100.0,
                               "isCcass": 0
                         },
                         {
                               "name": "中银国际",
                               "netVolume": 3050.0,
-                              "pct": 14.7,
+                              "pct": 14.3,
                               "isCcass": 0
                         },
                         {
                               "name": "巴克莱",
                               "netVolume": 1250.0,
-                              "pct": 6.0,
+                              "pct": 5.9,
                               "isCcass": 0
                         },
                         {
                               "name": "ABN",
                               "netVolume": 600.0,
-                              "pct": 2.9,
+                              "pct": 2.8,
                               "isCcass": 0
                         },
                         {
@@ -932,19 +932,19 @@
                         {
                               "name": "凯基证券",
                               "netVolume": 450.0,
-                              "pct": 2.2,
+                              "pct": 2.1,
                               "isCcass": 0
                         },
                         {
                               "name": "IMC",
                               "netVolume": 450.0,
-                              "pct": 2.2,
+                              "pct": 2.1,
                               "isCcass": 0
                         },
                         {
                               "name": "华侨证券",
                               "netVolume": 200.0,
-                              "pct": 1.0,
+                              "pct": 0.9,
                               "isCcass": 0
                         },
                         {
@@ -981,8 +981,8 @@
                         },
                         {
                               "name": "工银亚洲",
-                              "netVolume": -1150.0,
-                              "pct": 24.7,
+                              "netVolume": -1200.0,
+                              "pct": 25.8,
                               "isCcass": 0
                         },
                         {
@@ -998,6 +998,12 @@
                               "isCcass": 0
                         },
                         {
+                              "name": "复星国际",
+                              "netVolume": -650.0,
+                              "pct": 14.0,
+                              "isCcass": 0
+                        },
+                        {
                               "name": "花旗环球",
                               "netVolume": -650.0,
                               "pct": 14.0,
@@ -1010,13 +1016,7 @@
                               "isCcass": 0
                         },
                         {
-                              "name": "老虎国际",
-                              "netVolume": -500.0,
-                              "pct": 10.8,
-                              "isCcass": 0
-                        },
-                        {
-                              "name": "复星国际",
+                              "name": "交银国际",
                               "netVolume": -500.0,
                               "pct": 10.8,
                               "isCcass": 0
@@ -1075,12 +1075,12 @@
                   "todayUsedShare": 0.0,
                   "todayUsedAmount": 0.0,
                   "percentLeft": 34.7904,
-                  "valueType": 0,
+                  "valueType": 3,
                   "status": "expired",
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -2,
+                  "daysLeft": -3,
                   "dataDate": "2026-12-09",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -1298,138 +1298,138 @@
                         },
                         {
                               "tradeDate": "2026-12-09",
-                              "valueType": 0,
-                              "valueTypeText": "未使用",
+                              "valueType": 3,
+                              "valueTypeText": "实际",
                               "valuePredict": -5342485.0,
                               "valueAjust": 0.0,
                               "valueActual": 133691870.0,
                               "valueUsedShare": 0.0,
-                              "valueActualShare": null,
+                              "valueActualShare": 1905800.0,
                               "colourProportion": 0.0
                         }
                   ],
                   "brokerBuyTop10": [
                         {
-                              "name": "JPMorgan",
-                              "netVolume": 19000.0,
+                              "name": "花旗银行",
+                              "netVolume": 126948.0,
                               "pct": 100.0,
-                              "isCcass": 0
-                        },
-                        {
-                              "name": "高盛亚洲",
-                              "netVolume": 13700.0,
-                              "pct": 72.1,
-                              "isCcass": 0
+                              "isCcass": 1
                         },
                         {
                               "name": "摩根香港",
-                              "netVolume": 11500.0,
-                              "pct": 60.5,
-                              "isCcass": 0
+                              "netVolume": 13490.0,
+                              "pct": 10.6,
+                              "isCcass": 1
                         },
                         {
-                              "name": "Merrill",
-                              "netVolume": 1300.0,
-                              "pct": 6.8,
-                              "isCcass": 0
+                              "name": "法巴银行",
+                              "netVolume": 11000.0,
+                              "pct": 8.7,
+                              "isCcass": 1
                         },
                         {
                               "name": "华盛证券",
-                              "netVolume": 1300.0,
-                              "pct": 6.8,
-                              "isCcass": 0
+                              "netVolume": 8700.0,
+                              "pct": 6.9,
+                              "isCcass": 1
                         },
                         {
-                              "name": "巴克莱",
-                              "netVolume": 200.0,
-                              "pct": 1.1,
-                              "isCcass": 0
+                              "name": "协联证券",
+                              "netVolume": 5000.0,
+                              "pct": 3.9,
+                              "isCcass": 1
                         },
                         {
-                              "name": "立桥证券",
-                              "netVolume": 200.0,
-                              "pct": 1.1,
-                              "isCcass": 0
+                              "name": "东方财富",
+                              "netVolume": 3500.0,
+                              "pct": 2.8,
+                              "isCcass": 1
                         },
                         {
-                              "name": "光大投资",
-                              "netVolume": 100.0,
-                              "pct": 0.5,
-                              "isCcass": 0
+                              "name": "凯基证券",
+                              "netVolume": 2600.0,
+                              "pct": 2.0,
+                              "isCcass": 1
                         },
                         {
-                              "name": "中顺证券",
-                              "netVolume": 100.0,
-                              "pct": 0.5,
-                              "isCcass": 0
+                              "name": "大华继显",
+                              "netVolume": 1200.0,
+                              "pct": 0.9,
+                              "isCcass": 1
                         },
                         {
-                              "name": "一中证券",
-                              "netVolume": 100.0,
-                              "pct": 0.5,
-                              "isCcass": 0
+                              "name": "胜利证券",
+                              "netVolume": 500.0,
+                              "pct": 0.4,
+                              "isCcass": 1
+                        },
+                        {
+                              "name": "盈透证券",
+                              "netVolume": 400.0,
+                              "pct": 0.3,
+                              "isCcass": 1
                         }
                   ],
                   "brokerSellTop10": [
                         {
-                              "name": "国泰君安",
-                              "netVolume": -41600.0,
+                              "name": "中信建投",
+                              "netVolume": -57068.0,
                               "pct": 100.0,
-                              "isCcass": 0
+                              "isCcass": 1
                         },
                         {
-                              "name": "中信建投",
-                              "netVolume": -27400.0,
-                              "pct": 65.9,
-                              "isCcass": 0
+                              "name": "国泰君安",
+                              "netVolume": -41600.0,
+                              "pct": 72.9,
+                              "isCcass": 1
+                        },
+                        {
+                              "name": "汇丰银行",
+                              "netVolume": -27900.0,
+                              "pct": 48.9,
+                              "isCcass": 1
                         },
                         {
                               "name": "招银国际",
-                              "netVolume": -7900.0,
-                              "pct": 19.0,
-                              "isCcass": 0
+                              "netVolume": -7100.0,
+                              "pct": 12.4,
+                              "isCcass": 1
                         },
                         {
-                              "name": "盈透证券",
-                              "netVolume": -6100.0,
-                              "pct": 14.7,
-                              "isCcass": 0
-                        },
-                        {
-                              "name": "富途证券",
+                              "name": "中银香港",
                               "netVolume": -5800.0,
-                              "pct": 13.9,
-                              "isCcass": 0
+                              "pct": 10.2,
+                              "isCcass": 1
                         },
                         {
-                              "name": "汇丰证券",
-                              "netVolume": -4500.0,
-                              "pct": 10.8,
-                              "isCcass": 0
+                              "name": "Merrill",
+                              "netVolume": -5648.0,
+                              "pct": 9.9,
+                              "isCcass": 1
+                        },
+                        {
+                              "name": "ABN AMRO",
+                              "netVolume": -4200.0,
+                              "pct": 7.3,
+                              "isCcass": 1
                         },
                         {
                               "name": "中信证券",
                               "netVolume": -3300.0,
-                              "pct": 7.9,
-                              "isCcass": 0
-                        },
-                        {
-                              "name": "宝生证券",
-                              "netVolume": -3100.0,
-                              "pct": 7.4,
-                              "isCcass": 0
+                              "pct": 5.8,
+                              "isCcass": 1
                         },
                         {
                               "name": "信诚证券",
                               "netVolume": -3000.0,
-                              "pct": 7.2,
-                              "isCcass": 0
+                              "pct": 5.2,
+                              "isCcass": 1
                         },
                         {
-                              "name": "盈立证券",
-                              "netVolume": -2500.0,
-                              "pct": 6.0,
-                              "isCcass": 0
+                              "name": "招商永隆",
+                              "netVolume": -3000.0,
+                              "pct": 5.2,
+                              "isCcass": 1
                         }
                   ],
                   "traceCount": []
@@ -1461,7 +1461,7 @@
                   "statusText": "额度耗尽",
                   "statusClass": "tag-red",
                   "protectPct": 100,
-                  "daysLeft": -6,
+                  "daysLeft": -7,
                   "dataDate": "2026-12-04",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -1831,7 +1831,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -19,
+                  "daysLeft": -20,
                   "dataDate": "2026-11-20",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -2219,7 +2219,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -30,
+                  "daysLeft": -31,
                   "dataDate": "2026-11-11",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -2589,7 +2589,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -47,
+                  "daysLeft": -48,
                   "dataDate": "2026-10-23",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -2926,7 +2926,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -48,
+                  "daysLeft": -49,
                   "dataDate": "2026-10-23",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -3303,7 +3303,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -55,
+                  "daysLeft": -56,
                   "dataDate": "2026-10-16",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -3691,7 +3691,7 @@
                   "statusText": "额度耗尽",
                   "statusClass": "tag-red",
                   "protectPct": 100,
-                  "daysLeft": -69,
+                  "daysLeft": -70,
                   "dataDate": "2026-10-02",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -4050,7 +4050,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -76,
+                  "daysLeft": -77,
                   "dataDate": "2026-09-25",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -4449,7 +4449,7 @@
                   "statusText": "额度耗尽",
                   "statusClass": "tag-red",
                   "protectPct": 100,
-                  "daysLeft": -76,
+                  "daysLeft": -77,
                   "dataDate": "2026-09-25",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -4819,7 +4819,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -83,
+                  "daysLeft": -84,
                   "dataDate": "2026-09-18",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -5218,7 +5218,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -107,
+                  "daysLeft": -108,
                   "dataDate": "2026-08-26",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -5599,7 +5599,7 @@
                   "statusText": "额度耗尽",
                   "statusClass": "tag-red",
                   "protectPct": 100,
-                  "daysLeft": -127,
+                  "daysLeft": -128,
                   "dataDate": "2026-08-06",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -5980,7 +5980,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -128,
+                  "daysLeft": -129,
                   "dataDate": "2026-08-05",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -6390,7 +6390,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -128,
+                  "daysLeft": -129,
                   "dataDate": "2026-08-05",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -6771,7 +6771,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -128,
+                  "daysLeft": -129,
                   "dataDate": "2026-08-05",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -7152,7 +7152,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -131,
+                  "daysLeft": -132,
                   "dataDate": "2026-07-31",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -7540,7 +7540,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -131,
+                  "daysLeft": -132,
                   "dataDate": "2026-07-31",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -7928,7 +7928,7 @@
                   "statusText": "额度耗尽",
                   "statusClass": "tag-red",
                   "protectPct": 100,
-                  "daysLeft": -132,
+                  "daysLeft": -133,
                   "dataDate": "2026-07-31",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -8298,7 +8298,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -138,
+                  "daysLeft": -139,
                   "dataDate": "2026-07-24",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -8646,7 +8646,7 @@
                   "statusText": "额度耗尽",
                   "statusClass": "tag-red",
                   "protectPct": 100,
-                  "daysLeft": -139,
+                  "daysLeft": -140,
                   "dataDate": "2026-07-24",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -9034,7 +9034,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -139,
+                  "daysLeft": -140,
                   "dataDate": "2026-07-24",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -9422,7 +9422,7 @@
                   "statusText": "额度耗尽",
                   "statusClass": "tag-red",
                   "protectPct": 100,
-                  "daysLeft": -139,
+                  "daysLeft": -140,
                   "dataDate": "2026-07-24",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -9781,7 +9781,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -140,
+                  "daysLeft": -141,
                   "dataDate": "2026-07-24",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -10180,7 +10180,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -140,
+                  "daysLeft": -141,
                   "dataDate": "2026-07-24",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -10550,7 +10550,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -141,
+                  "daysLeft": -142,
                   "dataDate": "2026-07-23",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -10920,7 +10920,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -141,
+                  "daysLeft": -142,
                   "dataDate": "2026-07-23",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -11290,7 +11290,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -141,
+                  "daysLeft": -142,
                   "dataDate": "2026-07-23",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -11689,7 +11689,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -141,
+                  "daysLeft": -142,
                   "dataDate": "2026-07-23",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -12059,7 +12059,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -146,
+                  "daysLeft": -147,
                   "dataDate": "2026-07-17",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -12436,7 +12436,7 @@
                   "statusText": "额度耗尽",
                   "statusClass": "tag-red",
                   "protectPct": 100,
-                  "daysLeft": -147,
+                  "daysLeft": -148,
                   "dataDate": "2026-07-17",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -12795,7 +12795,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -152,
+                  "daysLeft": -153,
                   "dataDate": "2026-07-10",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -13132,7 +13132,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -162,
+                  "daysLeft": -163,
                   "dataDate": "2026-07-02",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -13491,7 +13491,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -162,
+                  "daysLeft": -163,
                   "dataDate": "2026-07-02",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -13850,7 +13850,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -169,
+                  "daysLeft": -170,
                   "dataDate": "2026-06-25",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -14220,7 +14220,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -174,
+                  "daysLeft": -175,
                   "dataDate": "2026-06-18",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -14568,7 +14568,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -180,
+                  "daysLeft": -181,
                   "dataDate": "2026-06-12",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -14916,7 +14916,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -187,
+                  "daysLeft": -188,
                   "dataDate": "2026-06-05",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -15264,7 +15264,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -187,
+                  "daysLeft": -188,
                   "dataDate": "2026-06-05",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -15612,7 +15612,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -202,
+                  "daysLeft": -203,
                   "dataDate": "2026-05-22",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -15971,7 +15971,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -205,
+                  "daysLeft": -206,
                   "dataDate": "2026-05-20",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -16341,7 +16341,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -209,
+                  "daysLeft": -210,
                   "dataDate": "2026-05-15",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -16700,7 +16700,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -211,
+                  "daysLeft": -212,
                   "dataDate": "2026-05-14",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -17070,7 +17070,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -211,
+                  "daysLeft": -212,
                   "dataDate": "2026-05-14",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -17440,7 +17440,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -212,
+                  "daysLeft": -213,
                   "dataDate": "2026-05-13",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -17810,7 +17810,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -231,
+                  "daysLeft": -232,
                   "dataDate": "2026-04-24",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -18158,7 +18158,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -238,
+                  "daysLeft": -239,
                   "dataDate": "2026-04-17",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -18506,7 +18506,7 @@
                   "statusText": "额度耗尽",
                   "statusClass": "tag-red",
                   "protectPct": 100,
-                  "daysLeft": -252,
+                  "daysLeft": -253,
                   "dataDate": "2026-04-02",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -18876,7 +18876,7 @@
                   "statusText": "额度耗尽",
                   "statusClass": "tag-red",
                   "protectPct": 100,
-                  "daysLeft": -278,
+                  "daysLeft": -279,
                   "dataDate": "2026-03-06",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -19202,7 +19202,7 @@
                   "statusText": "额度耗尽",
                   "statusClass": "tag-red",
                   "protectPct": 100,
-                  "daysLeft": -279,
+                  "daysLeft": -280,
                   "dataDate": "2026-03-06",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -19539,7 +19539,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -280,
+                  "daysLeft": -281,
                   "dataDate": "2026-03-06",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -19887,7 +19887,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -281,
+                  "daysLeft": -282,
                   "dataDate": "2026-03-05",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -20235,7 +20235,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -281,
+                  "daysLeft": -282,
                   "dataDate": "2026-03-05",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -20583,7 +20583,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -281,
+                  "daysLeft": -282,
                   "dataDate": "2026-03-05",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -20960,7 +20960,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -286,
+                  "daysLeft": -287,
                   "dataDate": "2026-02-27",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -21326,7 +21326,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -292,
+                  "daysLeft": -293,
                   "dataDate": "2026-02-20",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -21652,7 +21652,7 @@
                   "statusText": "额度耗尽",
                   "statusClass": "tag-red",
                   "protectPct": 100,
-                  "daysLeft": -296,
+                  "daysLeft": -297,
                   "dataDate": "2026-02-16",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -22011,7 +22011,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -307,
+                  "daysLeft": -308,
                   "dataDate": "2026-02-06",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -22381,7 +22381,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -308,
+                  "daysLeft": -309,
                   "dataDate": "2026-02-06",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -22762,7 +22762,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -309,
+                  "daysLeft": -310,
                   "dataDate": "2026-02-05",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -23143,7 +23143,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -309,
+                  "daysLeft": -310,
                   "dataDate": "2026-02-05",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -23524,7 +23524,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -309,
+                  "daysLeft": -310,
                   "dataDate": "2026-02-05",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -23905,7 +23905,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -310,
+                  "daysLeft": -311,
                   "dataDate": "2026-02-04",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -24286,7 +24286,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -310,
+                  "daysLeft": -311,
                   "dataDate": "2026-02-04",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -24667,7 +24667,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -317,
+                  "daysLeft": -318,
                   "dataDate": "2026-01-28",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -25037,7 +25037,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -323,
+                  "daysLeft": -324,
                   "dataDate": "2026-01-22",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -25385,7 +25385,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -323,
+                  "daysLeft": -324,
                   "dataDate": "2026-01-22",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -25733,7 +25733,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -323,
+                  "daysLeft": -324,
                   "dataDate": "2026-01-22",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -26081,7 +26081,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -323,
+                  "daysLeft": -324,
                   "dataDate": "2026-01-22",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -26429,7 +26429,7 @@
                   "statusText": "额度耗尽",
                   "statusClass": "tag-red",
                   "protectPct": 100,
-                  "daysLeft": -330,
+                  "daysLeft": -331,
                   "dataDate": "2026-01-15",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -26777,7 +26777,7 @@
                   "statusText": "额度耗尽",
                   "statusClass": "tag-red",
                   "protectPct": 100,
-                  "daysLeft": -334,
+                  "daysLeft": -335,
                   "dataDate": "2026-01-09",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -27103,7 +27103,7 @@
                   "statusText": "已到期",
                   "statusClass": "tag-gray",
                   "protectPct": 100,
-                  "daysLeft": -335,
+                  "daysLeft": -336,
                   "dataDate": "2026-01-09",
                   "hasData": true,
                   "quotaFromExcel": null,
@@ -27412,383 +27412,6 @@
                         }
                   ],
                   "traceCount": []
-            },
-            {
-                  "code": "07618",
-                  "name": "京东工业",
-                  "listDate": "2025-12-11",
-                  "expireDate": "2026-01-07",
-                  "stabilizer": "Merrill",
-                  "stabilizerId": "B01224",
-                  "issuePrice": 14.1,
-                  "lastPrice": 12.61,
-                  "prevClose": 12.55,
-                  "changePct": 0.48,
-                  "vsIssuePct": -10.57,
-                  "quotaShare": 31681200.0,
-                  "quotaAmount": 446704920.0,
-                  "usedShare": 22565780.0,
-                  "usedAmount": 311789922.0,
-                  "usedPct": 69.8,
-                  "leftShare": 9115420.0,
-                  "leftAmount": 134914998.0,
-                  "todayUsedShare": 452200.0,
-                  "todayUsedAmount": 6270226.0,
-                  "percentLeft": 28.7723,
-                  "valueType": 3,
-                  "status": "expired",
-                  "statusText": "已到期",
-                  "statusClass": "tag-gray",
-                  "protectPct": 100,
-                  "daysLeft": -338,
-                  "dataDate": "2026-01-07",
-                  "hasData": true,
-                  "quotaFromExcel": null,
-                  "darkPool": null,
-                  "firstDay": null,
-                  "calendar": [
-                        {
-                              "tradeDate": "2025-12-11",
-                              "valueType": 1,
-                              "valueTypeText": "预测",
-                              "valuePredict": 141264624.0,
-                              "valueAjust": 0.0,
-                              "valueActual": 371360301.0,
-                              "valueUsedShare": 10273780.0,
-                              "valueActualShare": null,
-                              "colourProportion": 0.32
-                        },
-                        {
-                              "tradeDate": "2025-12-12",
-                              "valueType": 1,
-                              "valueTypeText": "预测",
-                              "valuePredict": 19276076.0,
-                              "valueAjust": 0.0,
-                              "valueActual": 371360301.0,
-                              "valueUsedShare": 1370000.0,
-                              "valueActualShare": null,
-                              "colourProportion": 0.04
-                        },
-                        {
-                              "tradeDate": "2025-12-15",
-                              "valueType": 1,
-                              "valueTypeText": "预测",
-                              "valuePredict": 15967690.0,
-                              "valueAjust": 0.0,
-                              "valueActual": 371360301.0,
-                              "valueUsedShare": 1148600.0,
-                              "valueActualShare": null,
-                              "colourProportion": 0.04
-                        },
-                        {
-                              "tradeDate": "2025-12-16",
-                              "valueType": 1,
-                              "valueTypeText": "预测",
-                              "valuePredict": 13501444.0,
-                              "valueAjust": 0.0,
-                              "valueActual": 371360301.0,
-                              "valueUsedShare": 986200.0,
-                              "valueActualShare": null,
-                              "colourProportion": 0.03
-                        },
-                        {
-                              "tradeDate": "2025-12-17",
-                              "valueType": 1,
-                              "valueTypeText": "预测",
-                              "valuePredict": 10393682.0,
-                              "valueAjust": 0.0,
-                              "valueActual": 371360301.0,
-                              "valueUsedShare": 749600.0,
-                              "valueActualShare": null,
-                              "colourProportion": 0.02
-                        },
-                        {
-                              "tradeDate": "2025-12-18",
-                              "valueType": 1,
-                              "valueTypeText": "预测",
-                              "valuePredict": 3329082.0,
-                              "valueAjust": 0.0,
-                              "valueActual": 371360301.0,
-                              "valueUsedShare": 240000.0,
-                              "valueActualShare": null,
-                              "colourProportion": 0.01
-                        },
-                        {
-                              "tradeDate": "2025-12-19",
-                              "valueType": 1,
-                              "valueTypeText": "预测",
-                              "valuePredict": 6668490.0,
-                              "valueAjust": 0.0,
-                              "valueActual": 371360301.0,
-                              "valueUsedShare": 477200.0,
-                              "valueActualShare": null,
-                              "colourProportion": 0.01
-                        },
-                        {
-                              "tradeDate": "2025-12-22",
-                              "valueType": 1,
-                              "valueTypeText": "预测",
-                              "valuePredict": 16558538.0,
-                              "valueAjust": 0.0,
-                              "valueActual": 371360301.0,
-                              "valueUsedShare": 1192000.0,
-                              "valueActualShare": null,
-                              "colourProportion": 0.04
-                        },
-                        {
-                              "tradeDate": "2025-12-23",
-                              "valueType": 1,
-                              "valueTypeText": "预测",
-                              "valuePredict": 14203680.0,
-                              "valueAjust": 0.0,
-                              "valueActual": 371360301.0,
-                              "valueUsedShare": 1046000.0,
-                              "valueActualShare": null,
-                              "colourProportion": 0.03
-                        },
-                        {
-                              "tradeDate": "2025-12-24",
-                              "valueType": 1,
-                              "valueTypeText": "预测",
-                              "valuePredict": 5274888.0,
-                              "valueAjust": 1082396.0,
-                              "valueActual": 371360301.0,
-                              "valueUsedShare": 388000.0,
-                              "valueActualShare": null,
-                              "colourProportion": 0.01
-                        },
-                        {
-                              "tradeDate": "2025-12-29",
-                              "valueType": 1,
-                              "valueTypeText": "预测",
-                              "valuePredict": 7466196.0,
-                              "valueAjust": 0.0,
-                              "valueActual": 371360301.0,
-                              "valueUsedShare": 549800.0,
-                              "valueActualShare": null,
-                              "colourProportion": 0.02
-                        },
-                        {
-                              "tradeDate": "2025-12-30",
-                              "valueType": 1,
-                              "valueTypeText": "预测",
-                              "valuePredict": 14633590.0,
-                              "valueAjust": 0.0,
-                              "valueActual": 371360301.0,
-                              "valueUsedShare": 1052000.0,
-                              "valueActualShare": null,
-                              "colourProportion": 0.03
-                        },
-                        {
-                              "tradeDate": "2025-12-31",
-                              "valueType": 2,
-                              "valueTypeText": "修正",
-                              "valuePredict": 1233824.0,
-                              "valueAjust": 28589604.0,
-                              "valueActual": 371360301.0,
-                              "valueUsedShare": 2033400.0,
-                              "valueActualShare": null,
-                              "colourProportion": 0.06
-                        },
-                        {
-                              "tradeDate": "2026-01-02",
-                              "valueType": 1,
-                              "valueTypeText": "预测",
-                              "valuePredict": 2848162.0,
-                              "valueAjust": 58590.0,
-                              "valueActual": 371360301.0,
-                              "valueUsedShare": 203600.0,
-                              "valueActualShare": null,
-                              "colourProportion": 0.01
-                        },
-                        {
-                              "tradeDate": "2026-01-05",
-                              "valueType": 1,
-                              "valueTypeText": "预测",
-                              "valuePredict": 1692232.0,
-                              "valueAjust": 722610.0,
-                              "valueActual": 371360301.0,
-                              "valueUsedShare": 121000.0,
-                              "valueActualShare": null,
-                              "colourProportion": 0.0
-                        },
-                        {
-                              "tradeDate": "2026-01-06",
-                              "valueType": 1,
-                              "valueTypeText": "预测",
-                              "valuePredict": 3851718.0,
-                              "valueAjust": 500480.0,
-                              "valueActual": 371360301.0,
-                              "valueUsedShare": 282400.0,
-                              "valueActualShare": 27723800.0,
-                              "colourProportion": 0.01
-                        },
-                        {
-                              "tradeDate": "2026-01-07",
-                              "valueType": 3,
-                              "valueTypeText": "实际",
-                              "valuePredict": 6270226.0,
-                              "valueAjust": 3984600.0,
-                              "valueActual": 371360301.0,
-                              "valueUsedShare": 452200.0,
-                              "valueActualShare": 27723800.0,
-                              "colourProportion": 0.01
-                        }
-                  ],
-                  "brokerBuyTop10": [
-                        {
-                              "name": "Merrill",
-                              "netVolume": 290000.0,
-                              "pct": 100.0,
-                              "isCcass": 1
-                        },
-                        {
-                              "name": "法巴银行",
-                              "netVolume": 207400.0,
-                              "pct": 71.5,
-                              "isCcass": 1
-                        },
-                        {
-                              "name": "中银香港",
-                              "netVolume": 158400.0,
-                              "pct": 54.6,
-                              "isCcass": 1
-                        },
-                        {
-                              "name": "汇丰银行",
-                              "netVolume": 110000.0,
-                              "pct": 37.9,
-                              "isCcass": 1
-                        },
-                        {
-                              "name": "新富证券",
-                              "netVolume": 15000.0,
-                              "pct": 5.2,
-                              "isCcass": 1
-                        },
-                        {
-                              "name": "创兴证券",
-                              "netVolume": 1600.0,
-                              "pct": 0.5,
-                              "isCcass": 1
-                        },
-                        {
-                              "name": "茂宸证券",
-                              "netVolume": 1000.0,
-                              "pct": 0.3,
-                              "isCcass": 1
-                        },
-                        {
-                              "name": "富昌证券",
-                              "netVolume": 800.0,
-                              "pct": 0.3,
-                              "isCcass": 1
-                        },
-                        {
-                              "name": "东亚银行",
-                              "netVolume": 200.0,
-                              "pct": 0.1,
-                              "isCcass": 1
-                        },
-                        {
-                              "name": "申万宏源",
-                              "netVolume": 0.0,
-                              "pct": 0.0,
-                              "isCcass": 1
-                        }
-                  ],
-                  "brokerSellTop10": [
-                        {
-                              "name": "摩根香港",
-                              "netVolume": -315600.0,
-                              "pct": 100.0,
-                              "isCcass": 1
-                        },
-                        {
-                              "name": "UBS HK",
-                              "netVolume": -151600.0,
-                              "pct": 48.0,
-                              "isCcass": 1
-                        },
-                        {
-                              "name": "富途证券",
-                              "netVolume": -104600.0,
-                              "pct": 33.1,
-                              "isCcass": 1
-                        },
-                        {
-                              "name": "花旗银行",
-                              "netVolume": -56800.0,
-                              "pct": 18.0,
-                              "isCcass": 1
-                        },
-                        {
-                              "name": "中银国际",
-                              "netVolume": -28600.0,
-                              "pct": 9.1,
-                              "isCcass": 1
-                        },
-                        {
-                              "name": "辉立证券",
-                              "netVolume": -24400.0,
-                              "pct": 7.7,
-                              "isCcass": 1
-                        },
-                        {
-                              "name": "盈立证券",
-                              "netVolume": -17200.0,
-                              "pct": 5.4,
-                              "isCcass": 1
-                        },
-                        {
-                              "name": "国都证券",
-                              "netVolume": -13200.0,
-                              "pct": 4.2,
-                              "isCcass": 1
-                        },
-                        {
-                              "name": "华盛证券",
-                              "netVolume": -9600.0,
-                              "pct": 3.0,
-                              "isCcass": 1
-                        },
-                        {
-                              "name": "广发证券",
-                              "netVolume": -9600.0,
-                              "pct": 3.0,
-                              "isCcass": 1
-                        }
-                  ],
-                  "traceCount": [
-                        {
-                              "type": "成交",
-                              "priceAverage": 13.73810934,
-                              "orderCount": 200.0,
-                              "volumeTotal": 87800.0,
-                              "amountTotal": 1206206.0
-                        },
-                        {
-                              "type": "委托",
-                              "priceAverage": 13.730287,
-                              "orderCount": 269.0,
-                              "volumeTotal": 216200.0,
-                              "amountTotal": 2968488.0
-                        },
-                        {
-                              "type": "撤单",
-                              "priceAverage": null,
-                              "orderCount": 0.0,
-                              "volumeTotal": 0,
-                              "amountTotal": 0
-                        },
-                        {
-                              "type": "改单",
-                              "priceAverage": null,
-                              "orderCount": 0.0,
-                              "volumeTotal": 0,
-                              "amountTotal": 0
-                        }
-                  ]
             }
       ]
 };
