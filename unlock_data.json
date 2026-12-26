@@ -6507,11 +6507,10 @@
       "listingDate": "2026-06-26",
       "liftDate": "2026-12-26",
       "liftDateObj": "2026-12-26",
-      "totalShares": 313000000,
+      "totalShares": 313241280,
       "totalAmountHKD": 3188796231,
       "unlockType": "基石解禁",
       "industry": "电子零件",
-      "source": "智通财经",
       "investors": [
         {
           "name": "Kaide Global Investment Ltd",
@@ -6682,11 +6681,12 @@
           "lockupMonths": 6
         }
       ],
+      "source": "Excel补充",
       "price": 4.7,
       "prevClose": 4.48,
       "changePct": 4.8,
-      "unlockValue": 1469535000,
-      "unlockValueYi": 14.69535,
+      "unlockValue": 1470667810,
+      "unlockValueYi": 14.706678096000001,
       "issuePrice": 10.18,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -6707,7 +6707,6 @@
       "totalAmountHKD": 241800000,
       "unlockType": "基石解禁",
       "industry": "数码解决方案服务",
-      "source": "智通财经",
       "investors": [
         {
           "name": "嘉实国际资产管理有限公司",
@@ -6758,6 +6757,7 @@
           "lockupMonths": 6
         }
       ],
+      "source": "Excel补充",
       "price": 35.1,
       "prevClose": 36.36,
       "changePct": -3.47,
@@ -6783,7 +6783,6 @@
       "totalAmountHKD": 2295398760,
       "unlockType": "基石解禁",
       "industry": "半导体",
-      "source": "智通财经",
       "investors": [
         {
           "name": "GIC Private Limited",
@@ -6994,6 +6993,7 @@
           "lockupMonths": 6
         }
       ],
+      "source": "Excel补充",
       "price": 54.2,
       "prevClose": 53.8,
       "changePct": 0.74,
@@ -7011,15 +7011,14 @@
     {
       "code": "06228.HK",
       "code_raw": "06228",
-      "name": "MERDEKAGOLD-DRS",
+      "name": "Merdekagold-Drs",
       "listingDate": "2026-06-26",
       "liftDate": "2026-12-26",
       "liftDateObj": "2026-12-26",
-      "totalShares": 44779799,
+      "totalShares": 44779800,
       "totalAmountHKD": 1191160000,
       "unlockType": "基石解禁",
       "industry": "黄金及贵金属",
-      "source": "智通财经",
       "investors": [
         {
           "name": "中国平安资产管理(香港)有限公司",
@@ -7110,11 +7109,12 @@
           "lockupMonths": 6
         }
       ],
+      "source": "Excel补充",
       "price": 19.16,
       "prevClose": 19.43,
       "changePct": -1.39,
-      "unlockValue": 857980949,
-      "unlockValueYi": 8.5798094884,
+      "unlockValue": 857980968,
+      "unlockValueYi": 8.57980968,
       "issuePrice": 26.6,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -7131,11 +7131,10 @@
       "listingDate": "2026-06-26",
       "liftDate": "2026-12-26",
       "liftDateObj": "2026-12-26",
-      "totalShares": 6416300,
+      "totalShares": 6416350,
       "totalAmountHKD": 1581008158,
       "unlockType": "基石解禁",
       "industry": "工业零件及器材",
-      "source": "智通财经",
       "investors": [
         {
           "name": "胜宏科技集团(香港)有限公司",
@@ -7290,11 +7289,12 @@
           "lockupMonths": 6
         }
       ],
+      "source": "Excel补充",
       "price": 142.7,
       "prevClose": 146.9,
       "changePct": -2.86,
-      "unlockValue": 915606010,
-      "unlockValueYi": 9.1560601,
+      "unlockValue": 915613145,
+      "unlockValueYi": 9.156131449999998,
       "issuePrice": 246.43,
       "ccassValidated": false,
       "ccassRatio": 0,
@@ -11103,5 +11103,5 @@
   ],
   "dropped": [],
   "warnings": [],
-  "today": "2026-12-25"
+  "today": "2026-12-26"
 }
